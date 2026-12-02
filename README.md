@@ -2,15 +2,13 @@
 
 Note, data and programs for
 
-> D. Plummer and A. Kovaľ, *New strongly regular graphs of negative Latin square type NL₁₃(36)*, draft of 1 December 2026.
+> D. Plummer and A. Kovaľ, *New strongly regular graphs of negative Latin square type NL₁₃(36)*, 2 December 2026.
 
 We construct 38 pairwise non-isomorphic strongly regular graphs with parameters (1296, 481, 172, 182) = NL₁₃(36).
 These parameters and those of the complements, (1296, 814, 514, 506), were open in Brouwer's table. The local
 ingredient is a spread of twelve 12-cliques in the M₁₂:2 graph srg(144, 66, 30, 30), which refines the rank-4
 M₁₂:2 scheme to an amorphic scheme of type (1,1,1,5,5). Any such scheme lifts to 1296 points with the four
 directions of AG(2,3).
-
-**Status: draft for co-author review. Not public yet.**
 
 ## Contents
 

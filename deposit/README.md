@@ -2,13 +2,13 @@
 
 Joint deposit of D. Plummer and A. Kovaľ.
 
-**Version 0.7 (1 December 2026), draft for co-author review.**
-- License: CC-BY-4.0 (agreed). Title agreed: "New strongly regular graphs of negative Latin square type NL₁₃(36)". DOI to
-  be assigned. Not public yet.
+**Version 0.7 (2 December 2026).**
+- License: CC-BY-4.0. Title of the note: "New strongly regular graphs of negative Latin square type NL₁₃(36)".
 - Since 0.6: A. Kovaľ's full (4,4,5) search package (`search/koval_split445_full/`: code, logs, data, his README with
   the Z3/Z4 orbit erratum, and its own SHA256SUMS) and his verification programs behind the paragraph in Section 7 of
   the note (`verification/koval_nl13_checks/`, with logs and a README that maps each program to the statement it
-  checks), both from his branch ak-checks-2026-11-30 and unchanged; his construction paper cited as version 1.1.
+  checks), both from his branch ak-checks-2026-11-30 and unchanged; his construction paper cited as version 1.1; local
+  paths removed from three raw logs (`search/small_groups/round1/run_0.log`, `search/schemes/nl344_brady_check/*.log`).
 - Since 0.5: the host-X run of our (4,4,5) check, which was missing from `search/split445_full/check445.log` (same
   script; no column at any vertex); notation (PSL), dates and the M₁₂:2 coset description aligned with the note;
   A. Kovaľ's verification statement of 1 December 2026.
@@ -161,11 +161,11 @@ None of the deposit code was run.
 **Update (1 December 2026), A. Kovaľ's statement for the note (§7 of `paper/nl13.tex`).** All checks on his side used
 programs written from the text; none of the construction code was run. The seed was rebuilt from §§3–4 of the note
 alone, with every identity of Lemmas 3.1–3.2 and Proposition 3.3 checked exactly. The 38 files are srg(1296,481,172,182)
-by an exact check on all pairs; pynauty, dreadnaut and Traces agree on the 38 classes and their groups, and the 4-clique
+by an exact check on all pairs; Traces gives the 38 groups, and the 4-clique
 distributions are pairwise different. GAP confirms Aut X = M₁₂:2, the spread stabilizer PSL(2,11), and the group of
 Theorem 1.1. The fusion count was repeated over all 2²⁹ colorings. Propositions 5.1 and 5.2 were recomputed from the
-rebuilt X and Y, with the same hosts, net counts and 38 graphs. His programs for these checks and his (4,4,5) package
-are to be added to this deposit.
+rebuilt X and Y, with the same hosts, net counts and 38 graphs. His programs for these checks are in `verification/koval_nl13_checks/`,
+and his (4,4,5) package is in `search/koval_split445_full/`.
 
 ### Notes on `docs/PROOF_seed.txt`
 
