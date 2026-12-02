@@ -1,0 +1,6 @@
+association scheme (5 classes R,C,T,X,Y): True
+R {np.float64(-1.0): np.int64(132), np.float64(11.0): np.int64(12)}
+C {np.float64(-1.0): np.int64(132), np.float64(11.0): np.int64(12)}
+T {np.float64(-1.0): np.int64(132), np.float64(11.0): np.int64(12)}
+X {np.float64(-5.0): np.int64(88), np.float64(7.0): np.int64(55), np.float64(55.0): np.int64(1)}
+Y {np.float64(-5.0): np.int64(88), np.float64(7.0): np.int64(55), np.float64(55.0): np.int64(1)}

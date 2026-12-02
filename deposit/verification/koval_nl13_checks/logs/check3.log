@@ -1,0 +1,15 @@
+|Aut X| = 190080 transitive true rank 4
+derived subgroup: order 95040 simple true perfect true; |C_G(G')| = 1
+G' isomorphic to MathieuGroup(12): true
+point stabilizer in G': order 660 simple true iso PSL(2,11): true
+stabilizer of the column spread in Aut X: order 
+660 iso PSL(2,11): true inside G': true
+  it fixes R: true fixes T: true
+  orbit length of the column spread under Aut X: 288; under G': 144
+G' fixes R: true fixes T: true
+an element outside G' maps R to T: true and T to R: true
+|Aut(seed)| = 47520 orbits [ 108, 1188 ]
+perfect residual N: order 660 simple true iso PSL(2,11): true normal true
+C = C_S(N): order 72 IdGroup [ 72, 40 ] ; IdGroup(S3 wr C2) = [ 72, 40 ]
+|N meet C| = 1 ; |N|*|C| = 
+47520 (direct product iff this equals |S| and the intersection is trivial)

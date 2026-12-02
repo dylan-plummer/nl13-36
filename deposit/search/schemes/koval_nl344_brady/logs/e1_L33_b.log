@@ -1,0 +1,10 @@
+SUB 14 order 72 norbits 2 transitive false name (C3 x C3) : Q8 | vars 110 eqs 286 | OPTIMAL solutions 16 complete True | U srg 0 | valid splits 0 | 51.0s
+SUB 15 order 54 norbits 4 transitive false name (C3 x C3) : C6 | vars 150 eqs 388 | FEASIBLE solutions 3 complete False | U srg 0 | valid splits 0 | 120.4s
+SUB 16 order 54 norbits 6 transitive false name (C3 x C3) : C6 | vars 155 eqs 398 | OPTIMAL solutions 8 complete True | U srg 0 | valid splits 0 | 64.0s
+SUB 17 order 54 norbits 4 transitive false name ((C3 x C3) : C3) : C2 | vars 150 eqs 388 | FEASIBLE solutions 12 complete False | U srg 0 | valid splits 0 | 120.5s
+SUB 18 order 48 norbits 6 transitive false name C2 x S4 | vars 183 eqs 446 | FEASIBLE solutions 13 complete False | U srg 0 | valid splits 0 | 120.6s
+SUB 19 order 48 norbits 5 transitive false name GL(2,3) | vars 175 eqs 443 | FEASIBLE solutions 2 complete False | U srg 0 | valid splits 0 | 120.5s
+SUB 20 order 48 norbits 3 transitive false name GL(2,3) | vars 169 eqs 429 | UNKNOWN solutions 0 complete False | U srg 0 | valid splits 0 | 120.5s
+SUB 21 order 48 norbits 4 transitive false name ((C4 x C2) : C2) : C3 | vars 166 eqs 436 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 118.1s
+SUB 22 order 39 norbits 8 transitive false name C13 : C3 | vars 202 eqs 548 | UNKNOWN solutions 0 complete False | U srg 0 | valid splits 0 | 120.3s
+SUB 23 order 36 norbits 8 transitive false name S3 x S3 | vars 239 eqs 596 | UNKNOWN solutions 0 complete False | U srg 0 | valid splits 0 | 120.3s

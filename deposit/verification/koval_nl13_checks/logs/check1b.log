@@ -1,0 +1,65 @@
+B nl13_0: srg OK |Aut|=47520 n_orbits=2 orbit sizes=[108, 1188] K4 total=253448838 min/vertex=782152 distinct per-vertex values=2  [119s]
+B nl13_1: srg OK |Aut|=23760 n_orbits=2 orbit sizes=[108, 1188] K4 total=259329438 min/vertex=799792 distinct per-vertex values=2  [229s]
+B nl13_2: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=261017613 min/vertex=804832 distinct per-vertex values=66  [343s]
+B nl13_3: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=260922222 min/vertex=804634 distinct per-vertex values=69  [456s]
+B nl13_4: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=260969634 min/vertex=804694 distinct per-vertex values=33  [555s]
+B nl13_5: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=260945064 min/vertex=804640 distinct per-vertex values=67  [673s]
+B nl13_6: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=260943768 min/vertex=804577 distinct per-vertex values=12  [787s]
+B nl13_7: srg OK |Aut|=432 n_orbits=8 orbit sizes=[108, 108, 108, 108, 216, 216, 216, 216] K4 total=261315288 min/vertex=805909 distinct per-vertex values=8  [895s]
+B nl13_8: srg OK |Aut|=432 n_orbits=24 orbit sizes=[54, 54, 54, 54, 54, 54]... K4 total=260963208 min/vertex=804835 distinct per-vertex values=23  [1009s]
+B nl13_9: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=260994042 min/vertex=805015 distinct per-vertex values=34  [1114s]
+B nl13_10: srg OK |Aut|=432 n_orbits=24 orbit sizes=[54, 54, 54, 54, 54, 54]... K4 total=261038619 min/vertex=805279 distinct per-vertex values=24  [1220s]
+B nl13_11: srg OK |Aut|=720 n_orbits=16 orbit sizes=[18, 18, 90, 90, 90, 90]... K4 total=260937288 min/vertex=804619 distinct per-vertex values=15  [1336s]
+B nl13_12: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=260885448 min/vertex=804580 distinct per-vertex values=12  [1451s]
+B nl13_13: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=261053928 min/vertex=805006 distinct per-vertex values=12  [1562s]
+B nl13_14: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=260938692 min/vertex=804661 distinct per-vertex values=68  [1676s]
+B nl13_15: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=260987400 min/vertex=804628 distinct per-vertex values=63  [1784s]
+B nl13_16: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=260857854 min/vertex=804391 distinct per-vertex values=35  [1888s]
+B nl13_17: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=261083088 min/vertex=805063 distinct per-vertex values=12  [1988s]
+B nl13_18: srg OK |Aut|=432 n_orbits=10 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 216, 216] K4 total=261074016 min/vertex=804991 distinct per-vertex values=10  [2099s]
+B nl13_19: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=261030006 min/vertex=804586 distinct per-vertex values=33  [2218s]
+B nl13_20: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=260949762 min/vertex=804664 distinct per-vertex values=12  [2360s]
+B nl13_21: srg OK |Aut|=432 n_orbits=10 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 216, 216] K4 total=261520218 min/vertex=806140 distinct per-vertex values=10  [2464s]
+B nl13_22: srg OK |Aut|=864 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=260852238 min/vertex=804484 distinct per-vertex values=11  [2567s]
+B nl13_23: srg OK |Aut|=144 n_orbits=72 orbit sizes=[18, 18, 18, 18, 18, 18]... K4 total=260938503 min/vertex=804787 distinct per-vertex values=67  [2668s]
+B nl13_24: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=260931402 min/vertex=804682 distinct per-vertex values=36  [2775s]
+B nl13_25: srg OK |Aut|=432 n_orbits=24 orbit sizes=[54, 54, 54, 54, 54, 54]... K4 total=261031329 min/vertex=804799 distinct per-vertex values=22  [2876s]
+B nl13_26: srg OK |Aut|=288 n_orbits=36 orbit sizes=[36, 36, 36, 36, 36, 36]... K4 total=260904132 min/vertex=804748 distinct per-vertex values=34  [2974s]
+B nl13_27: srg OK |Aut|=432 n_orbits=24 orbit sizes=[54, 54, 54, 54, 54, 54]... K4 total=260922060 min/vertex=804748 distinct per-vertex values=21  [3074s]
+B nl13_28: srg OK |Aut|=720 n_orbits=16 orbit sizes=[18, 18, 90, 90, 90, 90]... K4 total=260938503 min/vertex=804661 distinct per-vertex values=16  [3168s]
+B nl13_29: srg OK |Aut|=4320 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=261089568 min/vertex=805252 distinct per-vertex values=4  [3258s]
+B nl13_30: srg OK |Aut|=2160 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=261595008 min/vertex=806472 distinct per-vertex values=4  [3344s]
+B nl13_31: srg OK |Aut|=720 n_orbits=16 orbit sizes=[18, 18, 90, 90, 90, 90]... K4 total=260877213 min/vertex=804481 distinct per-vertex values=16  [3434s]
+B nl13_32: srg OK |Aut|=4320 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=260745318 min/vertex=803992 distinct per-vertex values=4  [3536s]
+B nl13_33: srg OK |Aut|=216 n_orbits=16 orbit sizes=[54, 54, 54, 54, 54, 54]... K4 total=261062946 min/vertex=804996 distinct per-vertex values=15  [3640s]
+B nl13_34: srg OK |Aut|=1080 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=260820918 min/vertex=804900 distinct per-vertex values=4  [3733s]
+B nl13_35: srg OK |Aut|=1080 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=261579078 min/vertex=806916 distinct per-vertex values=4  [3826s]
+B nl13_36: srg OK |Aut|=2160 n_orbits=4 orbit sizes=[108, 108, 540, 540] K4 total=261647118 min/vertex=806824 distinct per-vertex values=4  [3917s]
+B nl13_37: srg OK |Aut|=216 n_orbits=12 orbit sizes=[108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108] K4 total=261327438 min/vertex=806232 distinct per-vertex values=12  [4009s]
+B summary: |Aut| histogram (Traces) [(144, 6), (216, 2), (288, 6), (432, 7), (720, 3), (864, 6), (1080, 2), (2160, 2), (4320, 2), (23760, 1), (47520, 1)]
+B distinct 4-clique-per-vertex distributions: 38 ; distinct K4 totals: 37
+B graphs with two vertex orbits: ['nl13_0', 'nl13_1'] ; vertex-transitive: [] ; orbit numbers: [(2, 2), (4, 6), (8, 1), (10, 2), (12, 7), (16, 4), (24, 4), (36, 6), (72, 6)]
+B orders divisible by 1296: []
+C ls3: 27 files all srg(144, 33, 12, 6); distinct classes 27
+C ls5: 5 files all srg(144, 55, 22, 20); distinct classes 5
+C ls6: 89 files all srg(144, 66, 30, 30); distinct classes 89
+C our X is isomorphic to: ['ls5_1']
+C our Y is isomorphic to: ['ls5_0']
+C our F is isomorphic to: ['ls3_0']
+C our D is isomorphic to: ['ls6_1']
+C our C+Y is isomorphic to: ['ls6_2']
+C closure_Z2: |Aut| = 120; isomorphic to ['ls5_2']
+C closure_Z3: |Aut| = 96; isomorphic to ['ls5_3']
+C closure_Z4: |Aut| = 480; isomorphic to ['ls5_4']
+D (4,4,5): first graph spectrum [(False, -25), (False, 11), (True, 407)]  second [(False, -24), (False, 12), (True, 444)]
+D (3,4,4): first graph spectrum [(False, -25), (False, 11), (True, 407)]  second [(False, -24), (False, 12), (True, 444)]
+D Section 6: all four displayed lifts have spectra {407,11,-25} = NL11(36) and {444,12,-24} = NL12(36): PASS
+E enumerating 16384 x 32768 = 536870912 colourings
+E colourings with degree 481: 532550 ; colourings giving NL13(36): 6
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L1', 'L2'], 'Y': ['L3', 'L4']}
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L1', 'L3'], 'Y': ['L2', 'L4']}
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L2', 'L3'], 'Y': ['L1', 'L4']}
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L1', 'L4'], 'Y': ['L2', 'L3']}
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L2', 'L4'], 'Y': ['L1', 'L3']}
+    {'I': ['L1', 'L2', 'L3', 'L4'], 'R': ['I9'], 'C': ['I9'], 'T': ['I9'], 'X': ['L3', 'L4'], 'Y': ['L1', 'L2']}
+DONE 4033s

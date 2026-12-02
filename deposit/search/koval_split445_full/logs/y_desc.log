@@ -1,0 +1,15 @@
+orbit sizes [12, 132] ; 12-orbit cells (i,x): [(0, 11), (1, 11), (2, 11), (3, 11), (4, 11), (5, 11), (6, 11), (7, 11), (8, 11), (9, 11), (10, 11), (11, 11)]
+== y0 = 0 = cell (0, 0), 220 candidates
+ |s & 12-orbit| distribution: Counter({3: 110, 4: 110})
+ pairwise |s & s'| distribution: [(0, 110), (8, 330), (12, 660), (14, 660), (15, 1320), (17, 1320), (18, 2420), (20, 2640), (21, 2640), (23, 2640), (24, 2640), (26, 2420), (27, 1320), (29, 1320), (30, 660), (32, 660), (36, 330)]
+ row-count profiles (sorted multiplicities of row symbols): [((2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 6, 6), 55), ((1, 1, 1, 3, 3, 5, 5, 5, 5, 5, 5, 5), 55), ((2, 2, 2, 2, 2, 2, 4, 4, 6, 6, 6, 6), 55), ((1, 1, 3, 3, 3, 3, 3, 3, 5, 5, 5, 9), 55)]
+ closed under complement in N-bar(y0): True
+ distinct s & 12-orbit sets: 70  max multiplicity 6
+ each non-neighbour lies in how many candidates: [(110, 88)]
+== y0 = 11 = cell (0, 11), 220 candidates
+ |s & 12-orbit| distribution: Counter({11: 110, 0: 110})
+ pairwise |s & s'| distribution: [(0, 110), (8, 330), (12, 660), (14, 660), (15, 1320), (17, 1320), (18, 2420), (20, 2640), (21, 2640), (23, 2640), (24, 2640), (26, 2420), (27, 1320), (29, 1320), (30, 660), (32, 660), (36, 330)]
+ row-count profiles (sorted multiplicities of row symbols): [((2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 6, 6), 55), ((1, 1, 1, 3, 3, 5, 5, 5, 5, 5, 5, 5), 55), ((2, 2, 2, 2, 2, 2, 4, 4, 6, 6, 6, 6), 55), ((1, 1, 3, 3, 3, 3, 3, 3, 5, 5, 5, 9), 55)]
+ closed under complement in N-bar(y0): True
+ distinct s & 12-orbit sets: 2  max multiplicity 110
+ each non-neighbour lies in how many candidates: [(110, 88)]

@@ -1,0 +1,22 @@
+A1 M0 matching, differences distinct up to sign, 1-factorization, h_a orthogonal, positive sets meet in 3: PASS
+A2 Lemma 3.1: H symmetric, H^2=144I, H1=12*1, D=srg(144,66,30,30): PASS
+A3 f fixed-point-free permutation, f(x)-x bijective on F11*, commutes with squares; R,C,T pairwise orthogonal spreads;
+   T cliques of D; the three printed preimage sets are correct and meet every edge of M_a once: PASS
+A4 Prop 3.3: {I,R,C,T,X,Y} is a commutative association scheme (216 intersection numbers constant);
+   F=srg(144,33,12,6) [LS3(12)], X,Y=srg(144,55,22,20) [LS5(12)]: PASS
+   local eigenmatrix P1 (rows: const,PR,PC,PT,PX,PY; cols I,R,C,T,X,Y):
+[[ 1 11 11 11 55 55]
+ [ 1 11 -1 -1 -5 -5]
+ [ 1 -1 11 -1 -5 -5]
+ [ 1 -1 -1 11 -5 -5]
+ [ 1 -1 -1 -1  7 -5]
+ [ 1 -1 -1 -1 -5  7]]
+A5 |Aut X| = 190080  |Aut Y| = 660
+   orbital valencies of Aut(X): [1, 22, 55, 66]
+   Aut(X) has rank 4 with orbital graphs R+T (22), X (55), C+Y (66): PASS
+   group preserving every class R,C,T,X,Y: order 660 ; cell orbits [12, 132]
+   stabilizer of the column spread C in Aut(X): order 660 ; group fixing X, R and T separately: order 95040
+A6 Corollary 4.2 graph rebuilt from the note text: srg(1296,481,172,182) exact on all pairs: PASS
+   six choices of the X-directions: all srg; distinct pynauty certificates: 1 (note: one S4-orbit, so 1 expected)
+A7 |Aut(seed)| = 47520 orbits [108, 1188]
+DONE 22s

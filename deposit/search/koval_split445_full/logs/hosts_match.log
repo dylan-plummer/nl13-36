@@ -1,0 +1,5 @@
+Z2 sha256(closure_Z2.g6) = e3671bfc6a34c9e963785ceb006c5959a07004a5b6db197689b7d4ea83b490ed equal to hosts.npz: True srg: (144, {55}, {22}, {20})
+Z3 sha256(closure_Z3.g6) = 3600cbac1e8085016621545cb1078531969c192b01deeadaa5ae56eddf2c4ed6 equal to hosts.npz: True srg: (144, {55}, {22}, {20})
+Z4 sha256(closure_Z4.g6) = 0843bb6dea72c498b61f058746bb131e1911a10ca7d9ad843b120ab5052b3083 equal to hosts.npz: True srg: (144, {55}, {22}, {20})
+X srg: (144, {55}, {22}, {20})
+Y srg: (144, {55}, {22}, {20})

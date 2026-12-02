@@ -1,0 +1,5 @@
+A: 72
+B: 72 equal sets: True
+orbit of size 60 inside solution set: True
+orbit of size 12 inside solution set: True
+orbit sizes: [60, 12] sum 72 = count 72

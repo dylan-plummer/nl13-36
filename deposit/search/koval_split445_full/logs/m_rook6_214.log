@@ -1,0 +1,9 @@
+domain sizes: min 120 max 120 total 4320
+compat built 1.0s
+root AC: True; alive after root AC: total 4320
+VERDICT FOUND >= 5 (stopped at max) nodes 11 time 1.4s
+solution 0 exact check failures: []
+solution 1 exact check failures: []
+solution 2 exact check failures: []
+solution 3 exact check failures: []
+solution 4 exact check failures: []

@@ -1,0 +1,267 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amssymb,amsmath,mathtools}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+% Okabe--Ito colors used by the figures
+\definecolor{pA}{HTML}{0072B2}\definecolor{pB}{HTML}{E69F00}\definecolor{pC}{HTML}{009E73}\definecolor{pD}{HTML}{CC79A7}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\setlength{\emergencystretch}{1.5em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\one}{\mathbf{1}}
+\DeclareMathOperator{\srg}{srg}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\AG}{AG}
+\DeclareMathOperator{\AGL}{AGL}
+\newcommand{\LS}{\mathrm{LS}}
+\newcommand{\NL}{\mathrm{NL}}
+% Draft markers; remove before release.
+\newcommand{\draftnote}[1]{\textcolor{red!70!black}{\textsf{[#1]}}}
+
+\title[Strongly regular graphs of type $\NL_{13}(36)$]{New strongly regular graphs of negative Latin square type $\NL_{13}(36)$}
+
+\author{Dylan Plummer}
+\address{Case Western Reserve University School of Medicine, Cleveland, Ohio, USA}
+
+\author{Anton Kova\v{l}}
+\address{AI Lead, V\'UB banka, Bratislava, Slovakia}
+
+\date{Draft, 1 December 2026}
+
+\begin{document}
+
+
+\begin{abstract}
+We construct $38$ pairwise non-isomorphic strongly regular graphs with parameters $(1296,481,172,182)$, the negative Latin square type $\NL_{13}(36)$; this row and its complement were open. On $144$ points we refine the rank-$4$ scheme of $M_{12}{:}2$ to an amorphic scheme of type $(1,1,1,5,5)$: the grid orbital splits into its two parallel classes, and a new spread of twelve $12$-cliques splits the $66$-valent orbital graph. Any such scheme lifts to $1296$ points with the four parallel classes of $\AG(2,3)$. A closure operation on triples of coclique spreads gives the family of $38$; none of them is vertex-transitive.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+A graph of \emph{Latin square type} $\LS_m(n)$ is a regular graph of degree $m(n-1)$ on $n^2$ vertices whose eigenvalues on $\one^\perp$ are $n-m$ and $-m$ (for $m=1$ it is $nK_n$); a graph of \emph{negative Latin square type} $\NL_m(n)$ is a strongly regular graph with parameters $(n^2,m(n+1),m^2+3m-n,m^2+m)$ and eigenvalues $m$, $m-n$ on $\one^\perp$~\cite{BvM}. For $n=36$, $m=13$ this is $(1296,481,172,182)$, with spectrum $481^1\,13^{814}\,(-23)^{481}$. Brouwer's table~\cite{Btab} lists this row and its complement $(1296,814,514,506)$ as open (checked on \draftnote{deposit date}).
+
+\begin{theorem}\label{thm:main}
+There are at least $38$ pairwise non-isomorphic strongly regular graphs with parameters $(1296,481,172,182)$, none of them vertex-transitive. The graph of Corollary~\ref{cor:seed} has automorphism group $\PSL(2,11)\times(S_3\wr C_2)$ of order $47520$, with vertex orbits of sizes $108$ and $1188$.
+\end{theorem}
+
+Existence is proved by hand (Corollary~\ref{cor:seed}); the count, the groups and non-vertex-transitivity are computations (Section~\ref{sec:family}).
+
+\section{Amorphic schemes of Latin square type}\label{sec:vandam}
+
+Traces are taken on the whole space, including the constant vector. Let $v=n^2$ and $E=I-J/v$. A regular graph $A$ of degree $m(n-1)$ on $v$ vertices has the spectrum of $\LS_m(n)$ if and only if
+\begin{equation}\label{eq:LSform}
+A=\tfrac{m(n-1)}{v}J+nP-mE
+\end{equation}
+for an orthogonal projection $P\le E$ of rank $m(n-1)$; a $0/1$ symmetric matrix with zero diagonal and this spectrum is automatically regular.
+
+\begin{lemma}\label{lem:trace}
+If $A,A'$ are $0/1$ symmetric matrices with zero diagonal of the form~\eqref{eq:LSform} with $(m,P)$ and $(m',P')$, then $\tr(AA')=n^2\tr(PP')$. In particular $PP'=0$ if $A$ and $A'$ are edge-disjoint.
+\end{lemma}
+
+\begin{proof}
+$\tr(AA')=mm'(n-1)^2+n^2\tr(PP')-nm'\tr P-nm\tr P'+mm'(v-1)$, where the first term comes from the constant vector; with $\tr P=m(n-1)$, $\tr P'=m'(n-1)$ the scalar terms cancel. For edge-disjoint $A,A'$, $\tr(AA')=0$, and $\tr\bigl((PP')^\top PP'\bigr)=\tr(PP')=0$ forces $PP'=0$.
+\end{proof}
+
+\begin{proposition}[van Dam~{\cite[Thm.~3]{vD}}]\label{prop:vandam}
+If graphs $A_1,\dots,A_s$ of types $\LS_{m_i}(n)$ partition the edges of $K_{n^2}$, then $\sum_im_i=n+1$, the $P_i$ are pairwise orthogonal with sum $E$, and $\{I,A_1,\dots,A_s\}$ is an amorphic association scheme (every fusion is a scheme): a union of classes $S$ has type $\LS_{m_S}(n)$, $m_S=\sum_{i\in S}m_i$.
+\end{proposition}
+
+\begin{proof}
+Degrees give $\sum_im_i(n-1)=v-1$. By Lemma~\ref{lem:trace} the $P_i$ are pairwise orthogonal, so $\sum_iP_i\le E$ is a projection of rank $v-1$, hence equals $E$. The span of $I$ and the $A_i$ is the algebra spanned by $J/v$ and the $P_i$, and unions of classes have the form~\eqref{eq:LSform} with $P=\sum_{i\in S}P_i$. For a fusion with parts $S_j$, the span of $I$ and the unions is that of $J/v$ and the projections $\sum_{i\in S_j}P_i$, which is closed under products.
+\end{proof}
+
+We call $(m_1,\dots,m_s)$ the \emph{type} of the scheme.
+
+\begin{lemma}\label{lem:sub}
+If $K\le K'$ entrywise are $0/1$ symmetric matrices with zero diagonal with the spectra of $\LS_m(n)$ and $\LS_{m'}(n)$, then $K'-K$ has the spectrum of $\LS_{m'-m}(n)$.
+\end{lemma}
+
+\begin{proof}
+With projections $P,P'$ as in~\eqref{eq:LSform}, $\tr(KK')=\tr(K^2)$ and Lemma~\ref{lem:trace} give $\tr(PP')=\tr P$, so $\tr\bigl(P(I-P')P\bigr)=0$, $P\le P'$, and $K'-K$ has the form~\eqref{eq:LSform} with $P'-P$ and $m'-m$.
+\end{proof}
+
+A \emph{spread} is a partition of the $n^2$ points into $n$ blocks of size $n$; its relation graph, joining distinct points of a common block, is $nP-I$ on $\one^\perp$, with $P$ the projection onto the centered block indicators. Two spreads are \emph{orthogonal} if every block of one meets every block of the other in exactly one point; then their projections are orthogonal.
+
+\section{The local scheme on 144 points}\label{sec:local}
+
+Let $V=\F_{11}\cup\{\infty\}$ and $Q=\{1,3,4,5,9\}$, the nonzero squares; translations and multiplications fix $\infty$. Let
+\[
+M_0=\bigl\{\{\infty,0\}\bigr\}\cup\bigl\{\{x,x/2\}:x\in Q\bigr\},\qquad M_a=M_0+a\quad(a\in\F_{11}).
+\]
+Since $1/2$ and $-1$ are nonsquares, $M_0$ is a perfect matching whose five finite edges have distinct differences up to sign, so the $M_a$ form a $1$-factorization of $K_{12}$. Let $h_a\in\{\pm1\}^V$ be $+1$ exactly on $\{\infty\}\cup(a+Q)$. As $Q$ is an $(11,5,2)$ difference set, two positive sets meet in $3$ points, so $\one$ and the $h_a$ are an orthogonal basis of $\R^V$ with squared norms $12$. See Figure~\ref{fig:local}(a).
+
+The $144$ \emph{cells} are $V\times V$ (rows $i$, columns $x$). Let $H$ be the symmetric $\pm1$ matrix whose $(i,j)$ block is $J$ if $i=j$ and $h_ah_a^\top$ if $\{i,j\}\in M_a$.
+
+\begin{lemma}\label{lem:H}
+$H^2=144I$ and $H\one=12\cdot\one$, so $D=(J-H)/2$ is an $\srg(144,66,30,30)$ of type $\LS_6(12)$.
+\end{lemma}
+
+\begin{proof}
+The $h_a$ are balanced, so the row sums are $12$. The diagonal blocks of $H^2$ are $12\bigl(J+\sum_ah_ah_a^\top\bigr)=144I$. In an off-diagonal block $\{i,j\}\in M_a$ the terms through $l\in\{i,j\}$ vanish since $h_a^\top\one=0$, and every other term is $h_bh_b^\top h_ch_c^\top=0$ with $b\ne c$. Hence $D$ has degree $66$ and eigenvalues $\pm6$ on $\one^\perp$.
+\end{proof}
+
+The rows and the columns form spreads $\mathcal R$ and $\mathcal C$ of cocliques of $D$, since the diagonal blocks of $H$ and the diagonals of the $h_ah_a^\top$ are $+1$. Let $f$ be the fixed-point-free permutation of $V$ with $f(\infty)=0$, $f(0)=\infty$, $f(x)=-x$ on $Q$ and $f(x)=2x$ on the nonsquares (Figure~\ref{fig:local}(b)), and let $\mathcal T$ consist of $T_\infty=\{(i,i)\}$ and $T_b=\{(i+b,f(i)+b):i\in V\}$, $b\in\F_{11}$. Since $f(x)-x$ takes every nonzero value once on $\F_{11}^*$ ($-2$ is a square), and $T_b$ also contains the cells $(\infty,b)$ and $(b,\infty)$, $\mathcal T$ is a spread of transversals, and $\mathcal R,\mathcal C,\mathcal T$ are pairwise orthogonal.
+
+\begin{lemma}\label{lem:T}
+Every block of $\mathcal T$ is a clique of $D$.
+\end{lemma}
+
+\begin{proof}
+Cells $(i,y),(j,z)$ with $\{i,j\}\in M_a$ are adjacent if and only if $h_a(y)\ne h_a(z)$. For $T_\infty$ it suffices, by translation, that $\{\infty\}\cup Q$ meets every edge of $M_0$ once, which holds as $x/2\notin Q$ for $x\in Q$. For $T_0$ we need that $f^{-1}(\{\infty\}\cup(a+Q))$ meets every edge of $M_a$ once. Multiplication by squares commutes with $f$ and maps $(M_a,h_a)$ to $(M_{\gamma a},h_{\gamma a})$, so $a\in\{0,1,2\}$ suffice, with preimages $\{0,2,6,7,8,10\}$, $\{0,1,2,5,8,9\}$ and $\{0,4,5,7,8,\infty\}$; each meets every edge of $M_a$ once. The translations $(i,y)\mapsto(i+b,y+b)$ preserve $D$ and map $T_0$ to $T_b$.
+\end{proof}
+
+Let $R,C,T$ be the relation graphs of the three spreads, and
+\[
+F=R+C+T,\qquad X=D-T,\qquad Y=J-I-D-R-C.
+\]
+
+\begin{proposition}\label{prop:local}
+$\{I,R,C,T,X,Y\}$ is an amorphic scheme of type $(1,1,1,5,5)$; $F$ has type $\LS_3(12)$ and $X,Y$ are $\srg(144,55,22,20)$ of type $\LS_5(12)$.
+\end{proposition}
+
+\begin{proof}
+On $\one^\perp$ write $R=12P_R-I$, $C=12P_C-I$, $T=12P_T-I$ and $D=12P_D-6I$. The centered indicator of a $12$-clique (coclique) of $D$ has Rayleigh quotient $6$ ($-6$), the extreme eigenvalue, so $P_T\le P_D$ and $P_R,P_C\le E-P_D$. Thus $X=12(P_D-P_T)-5I$ and $Y=12(E-P_D-P_R-P_C)-5I$ with projections of rank $55$, and Proposition~\ref{prop:vandam} applies.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{\input{figures/fig_local.tikz}}
+\caption{The local scheme. Nonzero elements of $\F_{11}$ are drawn in the order $2^0,\dots,2^9$, so squares (filled) alternate with nonsquares. (a) $M_0$ is every other edge of the $10$-cycle together with $\{0,\infty\}$; the positive set of $h_0$ (filled, and $\infty$) meets every edge once, so $T_\infty$ is a clique of $D$. All other $M_a,h_a$ are translates. (b) The permutation $f$, with $T_0=\{(i,f(i))\}$. (c) The rank-$4$ scheme of $M_{12}{:}2$ (valencies in gray) and its refinement: the grid splits into its two parallel classes, which $M_{12}$ fixes (dotted), and the column spread splits $C\cup Y$ (dashed).}
+\label{fig:local}
+\end{figure}
+
+\emph{The scheme in $M_{12}$ terms.} $X$ is an orbital graph of the rank-$4$ action of $M_{12}{:}2$ on the $144$ cosets of $\PGL(2,11)$~\cite{CMS,BIK,Allen} ($M_{12}$ itself has rank $5$ on the cosets of $\PSL(2,11)$). In our labeling $\Aut(X)\cong M_{12}{:}2$ has orbital graphs $R\cup T$ (a $12\times12$ grid), $X$ and $C\cup Y$ (an $\srg(144,66,30,30)$); $M_{12}$ fixes the two parallel classes $\mathcal R$ and $\mathcal T$ of the grid, and the outer automorphism swaps them. The new ingredient is the column spread $\mathcal C$: twelve $12$-cliques of $C\cup Y$ transversal to the grid, which splits $C\cup Y$ into $C+Y$ (by itself it refines the rank-$4$ scheme only to $\{I,R\cup T,X,C,Y\}$). Its stabilizer is $\PSL(2,11)\le M_{12}$, of order $660$, which therefore also fixes $\mathcal R$ and $\mathcal T$ and is the group preserving every class (computed with bliss~\cite{bliss}, nauty~\cite{nauty} and GAP~4.12.2~\cite{GAP}). We know of no earlier mention of this spread or of a scheme of type $(1,1,1,5,5)$ or $(3,5,5)$ on $144$ points. The matrix $H$ is a Bush-type Hadamard matrix with rank-one blocks as in~\cite{Kh85,Kh00}; the construction was motivated by Kova\v{l}'s construction~\cite{Kov}, which deletes two spreads on which $H$ is $+1$ (cocliques of $D$), whereas $H$ is $-1$ on the blocks of $\mathcal T$ (cliques of $D$).
+
+\section{The lift to 1296 points}\label{sec:lift}
+
+For a direction (parallel class) $d$ of $\AG(2,3)$ let $L_d$ join distinct points on a common line of direction $d$.
+
+\begin{theorem}\label{thm:lift}
+Let $F$ be a graph on $144$ points with the spectrum of $\LS_3(12)$, $N=J-I-F$, and let $K_1,\dots,K_4$ be symmetric $0/1$ matrices with zero diagonal and the spectrum of $\LS_5(12)$ with
+\begin{equation}\label{eq:balance}
+K_1+K_2+K_3+K_4=2N.
+\end{equation}
+Then $A=F\otimes I_9+\sum_{d=1}^4(I_{144}+K_d)\otimes L_d$ is an $\srg(1296,481,172,182)$.
+\end{theorem}
+
+\begin{proof}
+The plane matrices have disjoint supports, so $A$ is a graph of degree $33+4\cdot2\cdot56=481$, and~\eqref{eq:balance} gives $K_d\le N$. Write $\R^9=\R\one\oplus V_1\oplus\dots\oplus V_4$, with $V_d$ the zero-sum functions constant on the lines of direction $d$; $L_d$ acts as $2$ on $\R\one$ and $V_d$ and as $-1$ on $V_{d'}$, $d'\ne d$. On $\R^{144}\otimes\one$, $A$ acts as $F+8I+4N=4J+4I-3F$, with eigenvalue $481$ on $\one$ and $13$, $-23$ on $\one^\perp$. On $\R^{144}\otimes V_d$ it acts as $J-2I-3(N-K_d)$; since $N$ has type $\LS_{10}(12)$ (Lemma~\ref{lem:sub} with $K'=J-I$), Lemma~\ref{lem:sub} makes $N-K_d$ of type $\LS_5(12)$ (eigenvalues $55,7,-5$), giving $-23$ on $\one\otimes V_d$ and $-23$, $13$ on $\one^\perp\otimes V_d$. So $A^2=299I-10A+182J$.
+\end{proof}
+
+The $K_d$ need not commute with each other or lie in one scheme.
+
+\begin{corollary}\label{cor:seed}
+With $G=L_1+L_2$ the $3\times3$ rook graph and $G'=L_3+L_4$, the graph $F\otimes I_9+(X+I_{144})\otimes G+(Y+I_{144})\otimes G'$ is an $\srg(1296,481,172,182)$.
+\end{corollary}
+
+The \emph{product scheme} has the $30$ relations $\rho\otimes\pi$ with $\rho\in\{I_{144},R,C,T,X,Y\}$ and $\pi\in\{I_9,L_1,\dots,L_4\}$, the latter being the scheme of $\AG(2,3)$. Testing all $2^{29}$ colorings of its $29$ non-identity relations shows that the six graphs obtained by choosing which two directions form $G$ are the only fusions of the product scheme giving $\NL_{13}(36)$; they form one orbit of the $S_4$ induced by $\AGL(2,3)$ on the directions, so the six graphs are isomorphic. The lift resembles the product constructions of negative Latin square partial difference sets~\cite{Pol,PDS}, but needs no group.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{\input{figures/fig_lift.tikz}}
+\caption{(a) The four directions of $\AG(2,3)$. (b) Vertices are pairs (cell, plane point): over one point they are joined by $F$, over two points of a line of direction $d$ by $I+K_d$; in Corollary~\ref{cor:seed}, $K_1=K_2=X$ and $K_3=K_4=Y$. (c) Net closure: the numbers of net orbits of $Y$ leading to the other four $\LS_5(12)$ graphs.}
+\label{fig:lift}
+\end{figure}
+
+\section{The family}\label{sec:family}
+
+\emph{Net closure.} A \emph{net} of a graph $B$ of type $\LS_5(12)$ is a set of three pairwise orthogonal spreads of $12$-cocliques of $B$. Let $F'$, the \emph{net graph}, be the union of their relation graphs. By the spread remark and Lemma~\ref{lem:trace}, $F'$ has type $\LS_3(12)$ and $F'+B$ type $\LS_8(12)$, so $B'=J-I-F'-B$ has type $\LS_5(12)$ (Lemma~\ref{lem:sub} with $K'=J-I$), and $J-I-F'=B+B'$ is a decomposition to which Theorem~\ref{thm:lift} applies. We call $X,Y$ and the other graphs reached this way the \emph{hosts}.
+
+\begin{proposition}[computation]\label{prop:closure}
+Iterating net closure from $X$ or $Y$ gives exactly five hosts up to isomorphism (Figure~\ref{fig:lift}(c)):
+\begin{center}\normalfont\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& $X$ & $Y$ & $Z_2$ & $Z_3$ & $Z_4$\\
+\midrule
+$|\Aut|$ & $190080$ & $660$ & $120$ & $96$ & $480$\\
+$12$-cocliques & $432$ & $300$ & $192$ & $192$ & $192$\\
+nets (orbits) & $288\ (1)$ & $3961\ (28)$ & $288\ (11)$ & $288\ (11)$ & $288\ (5)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here nets are labeled nets on one fixed copy of the host, with their orbits under its automorphism group. Every net of $X$, $Z_2$, $Z_3$ and $Z_4$ leads to $Y$.
+\end{proposition}
+
+\begin{proposition}[computation]\label{prop:38}
+Let $F'$ run over the $27$ isomorphism classes of net graphs of the hosts, and let $K_1,\dots,K_4$ run over the hosts contained in $J-I-F'$. Every quadruple satisfying~\eqref{eq:balance} consists of two complementary pairs: it is $(B,B,B',B')$ for a decomposition $J-I-F'=B+B'$, or $(B_1,B_1',B_2,B_2')$ for two decompositions with the same $F'$, up to the order of the directions. Up to $\Aut(F')$ and the $S_4$ on directions, these give exactly $38$ isomorphism classes, $28$ of the first kind and $10$ of the second. Their automorphism groups have orders
+\begin{center}\normalfont\small
+\begin{tabular}{@{}l*{11}{r}@{}}
+\toprule
+$|\Aut|$ & 144 & 216 & 288 & 432 & 720 & 864 & 1080 & 2160 & 4320 & 23760 & 47520\\
+graphs & 6 & 2 & 6 & 7 & 3 & 6 & 2 & 2 & 2 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+
+No order is divisible by $1296$, so none is vertex-transitive. The $38$ graphs are already distinguished by their distributions of $4$-cliques through a vertex. The enumeration is complete for the five hosts and this lift; splits of $J-I-F'$ into other $\LS_5(12)$ graphs were not searched. It gives a lower bound for the parameter set.
+
+\section{Open routes to \texorpdfstring{$\NL_{11}(36)$}{NL11(36)} and \texorpdfstring{$\NL_{12}(36)$}{NL12(36)}}\label{sec:open}
+
+A lift of the same kind reaches the open rows $\NL_{11}(36)$ and $\NL_{12}(36)$ from a local scheme of type $(4,4,5)$ (a finite scan of fusions of local Latin square schemes with at most four classes times $\AG(2,3)$ shows that all types reaching these rows fuse to this one), that is, a split of the complement of an $\LS_5(12)$ graph $B$ into two $\LS_4(12)$ graphs $U,U'$: then $B\otimes I_9+U\otimes G+U'\otimes G'$ and $U\otimes I_9+U'\otimes G+(B+I_{144})\otimes G'$ are $\NL_{11}(36)$ and $\NL_{12}(36)$. For $B\in\{X,Y,Z_2,Z_3,Z_4\}$ no such split exists. This is a computation with no symmetry assumed: for $X$, $Z_2$, $Z_3$ and $Z_4$ the linear conditions $(B+5I)(U+4I)=20J$ have no $0/1$ solution in some column; for $Y$ every column has $220$ solutions and a complete constraint search finds no consistent choice. Each case was decided by at least two solvers that agree (A.K.) and rechecked with a separately written model (D.P.); the verdicts carry no proof certificate. Edge decompositions of $K_{144}$ into graphs of types $\NL_{m_i}(12)$, $\sum_im_i=11$, are again amorphic schemes~\cite{vD}; a class has eigenvalue $13m_i$ on $\one$, $m_i-12$ on its own eigenspace and $m_i$ on the others. A scheme of type $(3,4,4)$ (classes $\NL_3(12)$, $\NL_4(12)$, $\NL_4(12)$) would also do, via
+\[
+A_1\otimes I_9+A_2\otimes L_1+A_3\otimes L_2+(I_{144}+A_1)\otimes G',\qquad A_2\otimes I_9+A_3\otimes L_1+(I_{144}+A_1)\otimes L_2+A_2\otimes G'.
+\]
+No scheme of type $(3,4,4)$ has the $\srg(144,52,16,20)$ of Brady~\cite{Brady} as a class (his two partial difference sets with these parameters, in $\mathrm{SmallGroup}(144,68)$ and $\mathrm{SmallGroup}(144,126)$, give isomorphic graphs with a group of order $576$): a computation with no symmetry assumed, two constraint solvers, no certificate (A.K.); D.P. repeated it on A.K.'s copy of the graph from $\mathrm{SmallGroup}(144,68)$ with a separately written model and both choices of the second class (complete enumeration of the candidate columns at one vertex, transported by the $576$ automorphisms and checked by direct enumeration at two further vertices; arc consistency then empties every domain; logs in the repository), with the same result. The rank-$8$ scheme of $\PSL(3,3)$ on $144$ points has no fusion of type $(3,4,4)$ (A.K.). Schemes containing its graph $\srg(144,39,6,12)$, and $(4,4,5)$ splits for $\LS_5(12)$ graphs other than the hosts, remain open.
+
+\section{Data and verification}\label{sec:data}
+
+The repository \url{https://github.com/dylan-plummer/nl13-36} \draftnote{DOI} contains the $38$ graphs, the $121$ local graphs on $144$ points ($27$ of type $\LS_3(12)$, the $5$ hosts, $89$ of type $\LS_6(12)$), programs that rebuild all $159$ graph6 files from the definitions in Section~\ref{sec:local}, and the programs and logs of every computation above, including both authors' independent checks of the searches in Section~\ref{sec:open} \draftnote{A.K.'s verification programs and his $(4,4,5)$ package to be added}. Programs written separately from the construction code rebuild the seed from the text, check every identity exactly on all pairs, and recompute the automorphism groups (nauty~\cite{nauty}, bliss~\cite{bliss}) and the fusion count.
+
+\emph{Independent verification by A.~Kova\v{l}.} All checks on A.K.'s side used programs written from the text; none of the construction code was run. The seed was rebuilt from Sections~\ref{sec:local} and~\ref{sec:lift} alone, with every identity of Lemmas~\ref{lem:H}--\ref{lem:T} and Proposition~\ref{prop:local} checked exactly. The $38$ files are $\srg(1296,481,172,182)$ by an exact check on all pairs; Traces~\cite{nauty} gives the $38$ groups, and the $4$-clique distributions are pairwise different. GAP~4.12.1~\cite{GAP} confirms $\Aut X=M_{12}{:}2$, the spread stabilizer $\PSL(2,11)$, and the group of Theorem~\ref{thm:main}. The fusion count of Section~\ref{sec:lift} was repeated over all $2^{29}$ colorings. Propositions~\ref{prop:closure} and~\ref{prop:38} were recomputed from the rebuilt $X$ and $Y$, with the same hosts, net counts and $38$ graphs.
+
+\emph{Use of AI.} The construction and the family enumeration were proposed by GPT-6.2 Astra (OpenAI). On D.P.'s side Claude Opus 5.5 (Anthropic) audited them, wrote the check programs and drafted this note. On A.K.'s side Claude Opus and Claude Fable (Anthropic) wrote and ran the verification programs and the searches of Section~\ref{sec:open} and refereed the text; one further reading was by JetBrains Junie running GPT-6.2 Astra. Both sides therefore used models of the same families; the checks are independent in authorship, session and code, not in model family. The authors have verified and take responsibility for all results.
+
+\begin{thebibliography}{99}
+
+\bibitem{Allen} W.~H.~Allen, \emph{Strongly regular graphs of rank four}, arXiv:2510.25410, 2025.
+
+\bibitem{Brady} A.~C.~Brady, \emph{New strongly regular graphs found via local search for partial difference sets}, Electron.\ J.\ Combin.\ \textbf{32}(1) (2025), \#P1.24.
+
+\bibitem{Btab} A.~E.~Brouwer, \emph{Parameters of strongly regular graphs}, \url{https://aeb.win.tue.nl/graphs/srg/srgtab.html}, consulted \draftnote{deposit date}.
+
+\bibitem{BIK} A.~E.~Brouwer, F.~Ihringer and W.~M.~Kantor, \emph{Strongly regular graphs satisfying the $4$-vertex condition}, Combinatorica \textbf{43} (2023), 257--276.
+
+\bibitem{BvM} A.~E.~Brouwer and H.~Van~Maldeghem, \emph{Strongly Regular Graphs}, Cambridge University Press, 2022.
+
+\bibitem{CMS} D.~Crnkovi\'c, N.~Mostarac and A.~\v{S}vob, \emph{Distance-regular graphs obtained from the Mathieu groups}, arXiv:2101.02790, 2021.
+
+\bibitem{GAP} The GAP~Group, \emph{GAP -- Groups, Algorithms, and Programming}, Versions 4.12.1 and 4.12.2, 2022, \url{https://www.gap-system.org}.
+
+\bibitem{bliss} T.~Junttila and P.~Kaski, \emph{Engineering an efficient canonical labeling tool for large and sparse graphs}, in: Proc.\ Ninth Workshop on Algorithm Engineering and Experiments (ALENEX), SIAM, 2007, 135--149.
+
+\bibitem{Kh85} H.~Kharaghani, \emph{New class of weighing matrices}, Ars Combin.\ \textbf{19} (1985), 69--72.
+
+\bibitem{Kh00} H.~Kharaghani, \emph{On the twin designs with the Ionin-type parameters}, Electron.\ J.\ Combin.\ \textbf{7} (2000), \#R1.
+
+\bibitem{Kov} A.~Kova\v{l}, \emph{Strongly regular graphs on 306, 400, 576, 784 and 1296 vertices from multi-orbit coset fusion and Bush-type Hadamard matrices}, Zenodo, version 1.1, 29 November 2026, \url{https://doi.org/10.5281/zenodo.24653995}.
+
+\bibitem{nauty} B.~D.~McKay and A.~Piperno, \emph{Practical graph isomorphism, II}, J.\ Symbolic Comput.\ \textbf{60} (2014), 94--112.
+
+\bibitem{Pol} J.~Polhill, \emph{Generalizations of partial difference sets from cyclotomy to nonelementary abelian $p$-groups}, Electron.\ J.\ Combin.\ \textbf{15} (2008), \#R125.
+
+\bibitem{PDS} J.~Polhill, J.~A.~Davis and K.~Smith, \emph{A new product construction for partial difference sets}, Des.\ Codes Cryptogr.\ \textbf{68} (2013), 155--161.
+
+\bibitem{vD} E.~R.~van~Dam, \emph{Strongly regular decompositions of the complete graph}, J.\ Algebraic Combin.\ \textbf{17} (2003), 181--201.
+
+\end{thebibliography}
+
+\end{document}

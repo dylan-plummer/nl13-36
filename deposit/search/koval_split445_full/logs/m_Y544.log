@@ -1,0 +1,4 @@
+domain sizes: min 220 max 220 total 31680
+compat built 99.0s
+root AC: True; alive after root AC: total 31680
+VERDICT COMPLETE INFEASIBLE nodes 1 time 111.3s

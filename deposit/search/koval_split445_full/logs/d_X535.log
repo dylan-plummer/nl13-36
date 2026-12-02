@@ -1,0 +1,4 @@
+y=0 rank=55 candidates=12 nodes=113449 agree_with_cpsat=True 8.0s
+y=77 rank=55 candidates=12 nodes=117221 agree_with_cpsat=True 16.5s
+y=143 rank=55 candidates=12 nodes=160027 agree_with_cpsat=True 27.1s
+DONE total 27.1s ALL AGREE

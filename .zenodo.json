@@ -1,0 +1,12 @@
+{
+  "title": "New strongly regular graphs of negative Latin square type NL_13(36)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Note, data and programs: 38 pairwise non-isomorphic strongly regular graphs with parameters (1296,481,172,182), the negative Latin square type NL_13(36), from a spread of twelve 12-cliques in the M_12:2 graph srg(144,66,30,30) and a lift with the four directions of AG(2,3). Includes the 121 local graphs on 144 points, the construction and replay programs, independent checks, and the searches for the analogous routes to NL_11(36) and NL_12(36).",
+  "creators": [
+    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA", "orcid": "0000-0002-8901-5369"},
+    {"name": "Kovaľ, Anton", "affiliation": "AI Lead, VÚB banka, Bratislava, Slovakia", "orcid": "0009-0009-3182-6626"}
+  ],
+  "keywords": ["strongly regular graph", "negative Latin square type", "amorphic association scheme", "Mathieu group M12", "graph6"],
+  "license": "cc-by-4.0"
+}

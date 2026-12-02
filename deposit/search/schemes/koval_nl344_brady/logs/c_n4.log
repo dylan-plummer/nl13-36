@@ -1,0 +1,18 @@
+B = GF16_C0 (16, 5, 0, 2) type (-1, -1, -1) {'mV': -1, 'kU': 5, 'lamU': 0, 'muU': 2}
+y=0 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=1 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=2 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=3 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=4 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=5 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=6 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=7 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=8 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=9 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=10 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=11 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=12 candidates=12 status=OPTIMAL complete=True wall=0.01s
+y=13 candidates=12 status=OPTIMAL complete=True wall=0.00s
+y=14 candidates=12 status=OPTIMAL complete=True wall=0.01s
+y=15 candidates=12 status=OPTIMAL complete=True wall=0.00s
+ALL COMPLETE total 0.5s

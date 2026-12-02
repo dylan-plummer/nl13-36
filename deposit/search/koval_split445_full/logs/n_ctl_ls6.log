@@ -1,0 +1,2 @@
+y=3 vars=1706 clauses=6408 cadical=UNSAT 0.2s drat-trim=VERIFIED 0.3s
+y=0 vars=1706 clauses=6408 cadical=SAT 0.1s solution re-check=True

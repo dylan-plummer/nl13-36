@@ -1,0 +1,24 @@
+SUB 13 order 72 norbits 2 transitive false name (C3 x C3) : C8 | vars 110 pairs 5034 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.9s
+SUB 14 order 72 norbits 2 transitive false name (C3 x C3) : Q8 | vars 110 pairs 5211 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.7s
+SUB 15 order 54 norbits 4 transitive false name (C3 x C3) : C6 | vars 150 pairs 7823 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.8s
+SUB 16 order 54 norbits 6 transitive false name (C3 x C3) : C6 | vars 155 pairs 6646 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 17.7s
+SUB 17 order 54 norbits 4 transitive false name ((C3 x C3) : C3) : C2 | vars 150 pairs 7694 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.8s
+SUB 18 order 48 norbits 6 transitive false name C2 x S4 | vars 183 pairs 8734 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.8s
+SUB 19 order 48 norbits 5 transitive false name GL(2,3) | vars 175 pairs 8593 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.8s
+SUB 20 order 48 norbits 3 transitive false name GL(2,3) | vars 169 pairs 10414 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.8s
+SUB 21 order 48 norbits 4 transitive false name ((C4 x C2) : C2) : C3 | vars 166 pairs 9163 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.8s
+SUB 22 order 39 norbits 8 transitive false name C13 : C3 | vars 202 pairs 10452 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 60.9s
+SUB 23 order 36 norbits 8 transitive false name S3 x S3 | vars 239 pairs 11820 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 1.4s
+SUB 24 order 36 norbits 4 transitive false name S3 x S3 | vars 228 pairs 16277 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.4s
+SUB 25 order 36 norbits 4 transitive false name (C3 x C3) : C4 | vars 220 pairs 15510 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.2s
+SUB 26 order 32 norbits 7 transitive false name C8 : (C2 x C2) | vars 264 pairs 15414 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.3s
+SUB 27 order 27 norbits 8 transitive false name (C3 x C3) : C3 | vars 284 pairs 18638 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.4s
+SUB 28 order 26 norbits 10 transitive false name D26 | vars 324 pairs 19159 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.4s
+SUB 29 order 24 norbits 8 transitive false name D24 | vars 344 pairs 24241 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.8s
+SUB 30 order 24 norbits 10 transitive false name S4 | vars 341 pairs 21300 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.6s
+SUB 31 order 24 norbits 8 transitive false name S4 | vars 335 pairs 24821 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.5s
+SUB 32 order 24 norbits 10 transitive false name C2 x A4 | vars 336 pairs 22418 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.5s
+SUB 33 order 24 norbits 6 transitive false name SL(2,3) | vars 314 pairs 24860 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 61.8s
+SUB 34 order 18 norbits 12 transitive false name C3 x S3 | vars 434 pairs 32018 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 62.2s
+SUB 35 order 18 norbits 8 transitive false name C3 x S3 | vars 424 pairs 35839 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 62.1s
+SUB 36 order 18 norbits 10 transitive false name C3 x S3 | vars 429 pairs 34148 | cpsat UNKNOWN solutions 0 complete False | exact-valid splits 0 | 62.8s

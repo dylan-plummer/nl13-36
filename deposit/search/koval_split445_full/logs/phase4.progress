@@ -1,0 +1,8 @@
+04:37:17 step d4_ctl_X535
+04:44:42 step d4_Z4_0
+04:45:04 step y_desc
+04:45:04 d4_Z4 KILLED by me: v4 control shows identical node count to v2 (113,421 vs 113,449) and 55x slower -> no gain
+04:45:05 step ysub_ctl
+04:45:08 step ysub_1
+04:45:33 step ysub_2
+04:45:52 step done4

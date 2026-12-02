@@ -1,0 +1,3 @@
+model: 48 literals, 1104 support clauses
+STATUS INFEASIBLE wall 0.0s
+VERDICT COMPLETE INFEASIBLE

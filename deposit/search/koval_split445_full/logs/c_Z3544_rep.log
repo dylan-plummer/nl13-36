@@ -1,0 +1,5 @@
+B = Z3 (144, 55, 22, 20) type (5, 4, 4) {'mV': 4, 'kU': 44, 'lamU': 16, 'muU': 12}
+y=0 candidates=0 status=INFEASIBLE complete=True wall=61.87s
+y=5 candidates=0 status=INFEASIBLE complete=True wall=21.05s
+y=6 candidates=0 status=INFEASIBLE complete=True wall=24.22s
+ALL COMPLETE total 108.2s

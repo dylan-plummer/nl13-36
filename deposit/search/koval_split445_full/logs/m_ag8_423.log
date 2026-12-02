@@ -1,0 +1,14 @@
+domain sizes: min 10 max 10 total 640
+compat built 0.1s
+root AC: True; alive after root AC: total 640
+VERDICT COMPLETE: exactly 10 solutions nodes 11 time 1.4s
+solution 0 exact check failures: []
+solution 1 exact check failures: []
+solution 2 exact check failures: []
+solution 3 exact check failures: []
+solution 4 exact check failures: []
+solution 5 exact check failures: []
+solution 6 exact check failures: []
+solution 7 exact check failures: []
+solution 8 exact check failures: []
+solution 9 exact check failures: []

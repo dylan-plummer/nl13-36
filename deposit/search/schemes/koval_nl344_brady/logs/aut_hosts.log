@@ -1,0 +1,4 @@
+L33_3 1 orbit; grpsize=11232; 3 gens; 10 nodes; maxlev=4 gens 3 orbit sizes [144]
+BR68_1 1 orbit; grpsize=576; 4 gens; 31 nodes (22 bad leaves); maxlev=3 gens 4 orbit sizes [144]
+BR126_1 1 orbit; grpsize=576; 4 gens; 42 nodes (33 bad leaves); maxlev=3 gens 4 orbit sizes [144]
+BR182_1 1 orbit; grpsize=11232; 4 gens; 12 nodes; maxlev=4 gens 4 orbit sizes [144]

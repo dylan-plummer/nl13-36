@@ -1,0 +1,15 @@
+model: 31680 literals, 4530240 support clauses
+Traceback (most recent call last):
+  File "/scratch/split445_2026_11_24/code/csp_cpsat.py", line 37, in <module>
+    st = sv.Solve(m)
+         ^^^^^^^^^^^
+  File "/opt/ortools-venv/lib/python3.12/site-packages/ortools/sat/python/cp_model.py", line 203, in deprecated_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ortools-venv/lib/python3.12/site-packages/ortools/sat/python/cp_model.py", line 2021, in Solve
+    return self.solve(model, callback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ortools-venv/lib/python3.12/site-packages/ortools/sat/python/cp_model.py", line 1771, in solve
+    self.__response = self.__solve_wrapper.solve(model.proto)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc

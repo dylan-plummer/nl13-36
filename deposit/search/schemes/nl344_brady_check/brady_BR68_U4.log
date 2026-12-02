@@ -1,0 +1,7 @@
+host BR68_1 = srg(144,52,16,20) exactly; U of type NL_4(12) = srg(144,52,16,20)
+|Aut| = 576
+vertex 0: 4 candidates OPTIMAL 66s
+vertex 1: direct enumeration agrees with transport (4, OPTIMAL, 97s)
+vertex 77: direct enumeration agrees with transport (4, OPTIMAL, 167s)
+root arc consistency: WIPE-OUT (no scheme)
+VERDICT: COMPLETE INFEASIBLE MAC nodes 0

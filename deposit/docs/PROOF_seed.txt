@@ -1,0 +1,145 @@
+A strongly regular graph with parameters (1296,481,172,182)
+24 November 2026
+
+The graph has negative Latin square type NL_13(36). Its complement has
+parameters (1296,814,514,506). Both orientations appear under a question
+mark in Brouwer's table. The construction uses a matching on twelve
+symbols, the quadratic residues modulo eleven, and the 3 by 3 rook graph.
+
+Three partitions of a grid
+
+Let V = F_11 union {infinity}, and let Q = {1,3,4,5,9}. Translation and
+multiplication by a nonzero field element fix infinity. Form a matching
+M_0 on V from {infinity,0} and the five pairs {x,x/2} for x in Q.
+Since 2 and -1 are nonsquares, its translates M_a partition the edges of
+K_12. Indeed, the five finite differences x/2 represent the five nonzero
+residues up to sign.
+
+Write h_a for the sign vector on V equal to +1 on {infinity} union (a+Q)
+and -1 elsewhere. The eleven h_a and the all-one vector form a Hadamard
+basis. Each h_a has six positive entries, and the positive sets of two
+distinct h_a meet in three entries. The latter follows by counting the
+differences of Q modulo eleven.
+
+On V x V use the symmetric sign matrix H with diagonal blocks J and with
+block (i,j) equal to h_a h_a^T when {i,j} belongs to M_a. Its row sum is
+12. In an off-diagonal block of H^2 all products vanish by orthogonality
+and balance. Each diagonal block is 12 times the sum of the twelve
+outer products of the Hadamard basis. Thus H^2 = 144 I. Its negative
+entries form the adjacency matrix D = (J-H)/2. This graph has degree
+66 and restricted eigenvalues 6 and -6. Every row and column of the
+grid is an independent set of size twelve.
+
+The third partition uses the permutation f of V given by
+
+    f(infinity) = 0,  f(0) = infinity,
+    f(x) = -x for x in Q,  f(x) = 2x for nonzero x outside Q.
+
+Take the diagonal of the grid and the eleven simultaneous translates
+of the graph of f. These twelve transversals partition V x V. On the
+nonzero finite symbols the differences f(x)-x are -2x on Q and x on
+its complement. They take every nonzero value once since -2 is a square.
+The pairs involving infinity account for the remaining off-diagonal cells.
+
+Each transversal is a clique in D. For the diagonal, the positive set
+of h_a chooses one endpoint of every edge of M_a. For the graph of f,
+the same assertion must hold for the inverse image under f of that
+positive set. Multiplication by any square preserves f and sends the
+data at a to those at ca, so just three checks suffice.
+
+    a    f^(-1)({infinity} union (a+Q))
+    0    0, 2, 6, 7, 8, 10
+    1    0, 1, 2, 5, 8, 9
+    2    0, 4, 5, 7, 8, infinity
+
+Each displayed set takes one endpoint of every pair in M_0+a.
+Translation preserves D, proving the assertion for all eleven translates.
+
+The edge partition on 144 cells
+
+Let R,C,T join distinct cells in a common row, column or third
+transversal, respectively. These are three pairwise orthogonal
+partitions, meaning that blocks from different partitions meet in one
+cell. Set
+
+    F = R+C+T,     X = D-T,     Y = J-I-D-R-C.
+
+They partition all edges of the complete graph on 144 cells. F has degree
+33 and restricted eigenvalues 9 and -3. X and Y both have degree 55 and
+restricted eigenvalues 7 and -5.
+
+Here is a short verification. On the all-one orthogonal complement the
+matrix of each spread is 12P-I, where P is the projection onto the
+contrasts between its twelve blocks. Orthogonality of partitions makes
+the three projection images pairwise orthogonal. For a transversal
+clique the Rayleigh quotient of its centered indicator in D is 6.
+For a row or column it is -6. These are the extreme restricted
+eigenvalues, so the corresponding contrasts lie in those eigenspaces.
+Consequently F is 12(P_R+P_C+P_T)-3I on this space. Writing D=12E-6I
+there, we have X=12(E-P_T)-5I and Y=12(I-E-P_R-P_C)-5I. Each expression
+inside parentheses is an orthogonal projection. This proves the asserted
+spectra, and gives local parameters (144,33,12,6) and (144,55,22,20).
+
+The nine-point factor
+
+Let P be the adjacency matrix of the 3 by 3 rook graph and Q' its
+complement. Use the graph on 144 x 9 points with adjacency matrix
+
+    A = F tensor I_9 + (X+I_144) tensor P + (Y+I_144) tensor Q'.
+
+The three nine-point relations have disjoint supports. A is symmetric,
+binary and hollow. Its row sum is 33 + 4(55+1) + 4(55+1) = 481.
+
+On the constant space of the nine-point factor the induced operator is
+4J+4I-3F. On its two restricted rook eigenspaces, P and Q' have the
+eigenvalue pairs (1,-2) and (-2,1). The induced operators are therefore
+J-2I-3Y and J-2I-3X. Both take the all-one vector on 144 cells to -23
+times itself. The local spectra now give 13 and -23 everywhere
+orthogonal to the global constant. The resulting identity is
+
+    A^2 = 299 I - 10 A + 182 J.
+
+This gives 172 common neighbours for an adjacent pair and 182 for a
+nonadjacent pair. The spectrum is 481^1, 13^814, (-23)^481.
+
+Audit and symmetry
+
+construct.py rebuilds the graph and writes the graph6 witness. The cell
+(i,j) and rook position (a,b) have vertex number 9(12i+j)+3a+b, with
+infinity represented by 11. audit.py reads only the graph6 file using
+the Python standard library. Integer bit intersections give 311688
+adjacent and 527472 nonadjacent pairs, all with the required counts.
+The SHA-256 of the single graph6 line including its final newline is
+cc6bc8b301328ee6b57a2118555b2fe54a6a014daa1e2315f73284c5b1edb8b5.
+
+Both nauty and bliss give full automorphism order 47520. Nauty finds
+two vertex orbits of sizes 108 and 1188. On the 144 cells local_group.py
+encodes X and Y as separate colours and verifies its generators preserve
+each of F,X,Y. GAP identifies this colour-preserving group of order 660
+as PSL(2,11). It acts independently of the rook group S_3 wr C_2 of
+order 72. Their direct product has order 47520 and is therefore the full
+automorphism group. In particular this realization is not Cayley.
+
+To reproduce from this directory in the srg environment, run
+
+    python construct.py
+    python audit.py
+    python symmetry.py
+    python local_group.py | gap -q
+
+The last two commands concern symmetry. The graph and its pair audit
+require only NumPy and the standard library, respectively.
+
+Context
+
+Kovaľ's construction deleting two positive-sign spreads from a Bush-type
+Hadamard matrix motivated the local question. Here the modular matching
+supplies an additional spread of the opposite sign. The complete local
+edge partition then supports the nine-point product.
+
+Kovaľ, Strongly regular graphs on 306, 400, 576, 784 and 1296 vertices
+from multi-orbit coset fusion and Bush-type Hadamard matrices.
+https://doi.org/10.5281/zenodo.23296158
+
+Brouwer's table, consulted 24 November 2026.
+https://aeb.win.tue.nl/graphs/srg/srgtab1251-1300.html

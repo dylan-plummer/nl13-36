@@ -1,0 +1,70 @@
+SUB 1 order 144 norbits 2 transitive false name S3 x S4 | vars 7 pairs 15 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.9s
+SUB 2 order 72 norbits 2 transitive false name C3 x S4 | vars 7 pairs 15 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.0s
+SUB 3 order 72 norbits 3 transitive false name (C3 x A4) : C2 | vars 11 pairs 33 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.0s
+SUB 4 order 72 norbits 2 transitive false name A4 x S3 | vars 8 pairs 20 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.0s
+SUB 5 order 48 norbits 2 transitive false name D8 x S3 | vars 13 pairs 60 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.0s
+SUB 6 order 48 norbits 3 transitive false name C2 x S4 | vars 13 pairs 54 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 7 order 36 norbits 4 transitive false name S3 x S3 | vars 17 pairs 78 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 8 order 36 norbits 3 transitive false name C3 x A4 | vars 12 pairs 42 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.0s
+SUB 9 order 24 norbits 3 transitive false name D24 | vars 23 pairs 161 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 10 order 24 norbits 3 transitive false name C2 x A4 | vars 18 pairs 117 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 11 order 24 norbits 2 transitive false name C3 x D8 | vars 16 pairs 99 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 12 order 24 norbits 4 transitive false name S4 | vars 19 pairs 117 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 13 order 24 norbits 2 transitive false name C2 x C2 x S3 | vars 20 pairs 150 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 14 order 24 norbits 4 transitive false name C2 x C2 x S3 | vars 23 pairs 140 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 15 order 24 norbits 2 transitive false name (C6 x C2) : C2 | vars 19 pairs 135 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 16 order 24 norbits 4 transitive false name S4 | vars 21 pairs 125 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 17 order 24 norbits 4 transitive false name S4 | vars 21 pairs 128 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 18 order 24 norbits 2 transitive false name C4 x S3 | vars 17 pairs 112 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 19 order 24 norbits 3 transitive false name (C6 x C2) : C2 | vars 20 pairs 130 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 20 order 18 norbits 6 transitive false name (C3 x C3) : C2 | vars 31 pairs 204 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 21 order 18 norbits 4 transitive false name C3 x S3 | vars 22 pairs 152 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 22 order 18 norbits 4 transitive false name C3 x S3 | vars 23 pairs 164 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 23 order 16 norbits 4 transitive false name C2 x D8 | vars 29 pairs 268 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 24 order 12 norbits 6 transitive false name D12 | vars 40 pairs 335 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 25 order 12 norbits 3 transitive false name C3 : C4 | vars 30 pairs 315 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 26 order 12 norbits 5 transitive false name A4 | vars 32 pairs 300 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 27 order 12 norbits 5 transitive false name D12 | vars 39 pairs 376 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 28 order 12 norbits 7 transitive false name D12 | vars 39 pairs 352 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 29 order 12 norbits 3 transitive false name C6 x C2 | vars 30 pairs 315 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 30 order 12 norbits 5 transitive false name A4 | vars 32 pairs 300 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 31 order 12 norbits 6 transitive false name D12 | vars 37 pairs 329 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 32 order 12 norbits 3 transitive false name C12 | vars 30 pairs 315 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 33 order 12 norbits 4 transitive false name C6 x C2 | vars 32 pairs 319 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 34 order 12 norbits 4 transitive false name D12 | vars 34 pairs 353 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 35 order 12 norbits 3 transitive false name D12 | vars 36 pairs 414 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 36 order 9 norbits 6 transitive false name C3 x C3 | vars 42 pairs 440 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 37 order 8 norbits 8 transitive false name C2 x C2 x C2 | vars 55 pairs 632 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 38 order 8 norbits 6 transitive false name D8 | vars 48 pairs 648 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 39 order 8 norbits 6 transitive false name D8 | vars 51 pairs 672 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 40 order 8 norbits 6 transitive false name D8 | vars 50 pairs 645 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 41 order 8 norbits 5 transitive false name C2 x C2 x C2 | vars 50 pairs 733 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 42 order 8 norbits 5 transitive false name C4 x C2 | vars 47 pairs 633 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 43 order 8 norbits 6 transitive false name D8 | vars 53 pairs 669 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 44 order 6 norbits 7 transitive false name C6 | vars 62 pairs 857 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 45 order 6 norbits 10 transitive false name S3 | vars 67 pairs 882 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 46 order 6 norbits 10 transitive false name S3 | vars 71 pairs 843 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 47 order 6 norbits 9 transitive false name S3 | vars 70 pairs 838 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 48 order 6 norbits 10 transitive false name S3 | vars 71 pairs 839 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 49 order 6 norbits 6 transitive false name C6 | vars 60 pairs 858 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 50 order 6 norbits 8 transitive false name S3 | vars 62 pairs 816 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 51 order 6 norbits 6 transitive false name S3 | vars 66 pairs 966 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 52 order 6 norbits 8 transitive false name C6 | vars 62 pairs 848 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 53 order 4 norbits 12 transitive false name C2 x C2 | vars 101 pairs 1474 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 54 order 4 norbits 13 transitive false name C2 x C2 | vars 99 pairs 1432 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 55 order 4 norbits 12 transitive false name C2 x C2 | vars 96 pairs 1485 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 56 order 4 norbits 9 transitive false name C4 | vars 90 pairs 1524 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 57 order 4 norbits 12 transitive false name C2 x C2 | vars 100 pairs 1455 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 58 order 4 norbits 9 transitive false name C4 | vars 90 pairs 1524 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 59 order 4 norbits 10 transitive false name C2 x C2 | vars 94 pairs 1548 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 60 order 4 norbits 9 transitive false name C2 x C2 | vars 96 pairs 1637 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 61 order 4 norbits 9 transitive false name C2 x C2 | vars 90 pairs 1629 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 62 order 3 norbits 14 transitive false name C3 | vars 122 pairs 1977 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 63 order 3 norbits 12 transitive false name C3 | vars 120 pairs 1998 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 64 order 3 norbits 14 transitive false name C3 | vars 122 pairs 1977 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.1s
+SUB 65 order 2 norbits 21 transitive false name C2 | vars 186 pairs 3213 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.2s
+SUB 66 order 2 norbits 21 transitive false name C2 | vars 190 pairs 3176 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.4s
+SUB 67 order 2 norbits 20 transitive false name C2 | vars 182 pairs 3184 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.3s
+SUB 68 order 2 norbits 18 transitive false name C2 | vars 186 pairs 3372 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.3s
+SUB 69 order 2 norbits 18 transitive false name C2 | vars 180 pairs 3366 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.5s
+SUB 70 order 1 norbits 36 transitive false name 1 | vars 360 pairs 6840 | cpsat INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 1.1s

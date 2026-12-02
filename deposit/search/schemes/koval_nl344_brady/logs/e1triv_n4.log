@@ -1,0 +1,1 @@
+SUB 1 order 1 trivial group | vars 80 eqs 240 | OPTIMAL solutions 72 complete True | U srg 72 | valid splits 72 | 1.5s

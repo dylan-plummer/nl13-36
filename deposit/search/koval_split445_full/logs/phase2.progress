@@ -1,0 +1,10 @@
+04:10:54 step start
+04:10:56 step modp_X
+04:10:57 step modp_Z2
+04:10:58 step modp_Z3
+04:11:00 step modp_Z4
+04:11:02 step cnf_ctl
+04:16:04 step cnf_ctl8
+04:16:05 step cnf_ctl6
+04:16:07 step cnf_X
+04:16:52 phase2 chain KILLED by me: SAT/DRAT engine passes n=6/n=8 controls but TIMES OUT (300 s) on the n=12 X (5,3,5) positive control -> not a usable second engine at n=12; switching to DFS3 (branch on RREF free variables)

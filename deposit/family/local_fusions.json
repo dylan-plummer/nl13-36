@@ -1,0 +1,2180 @@
+[
+ {
+  "file": "ls5_0.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 660,
+  "cliques12": 0,
+  "cocliques12": 300,
+  "canonical_sha256": "7f3432c8afeff4e51bb512e672cf3ccd887784f229f59c4a95e38a30187d0e07"
+ },
+ {
+  "file": "ls5_1.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 190080,
+  "cliques12": 0,
+  "cocliques12": 432,
+  "canonical_sha256": "d3d323b72cb8a4513a54a5c87281421e80f9597aa6811e1309caa51b24a012d5"
+ },
+ {
+  "file": "ls6_0.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 660,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0e3b01de83a39d05cc34438e3674b1252254d3555e0d14e31132ba51fab39d9b"
+ },
+ {
+  "file": "ls6_1.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 95040,
+  "cliques12": 12,
+  "cocliques12": 288,
+  "canonical_sha256": "fd4c6d2ad3c057bd0790ace69f87de3966004a83c9ac7182dfad77b76c5a2b91"
+ },
+ {
+  "file": "ls6_2.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 190080,
+  "cliques12": 144,
+  "cocliques12": 288,
+  "canonical_sha256": "2d943f97496ccd6717e8d1e859419a581db2af10964c543d76d97453c57e93ea"
+ },
+ {
+  "file": "ls6_3.g6",
+  "source": [
+   "X",
+   0,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 660,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "aec18fbcc79b6e80850b8c3900dc9e907e1cec0ecd71ebe8266b727a405cc522"
+ },
+ {
+  "file": "ls6_4.g6",
+  "source": [
+   "X",
+   0,
+   [
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 660,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "55551f5c0de9a0c98f3c7d0c424d6c93210d7eb6ca36c285c2abef41d7619bbe"
+ },
+ {
+  "file": "ls3_0.g6",
+  "source": [
+   "X",
+   0,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 1320,
+  "cliques12": 36,
+  "cocliques12": 14640,
+  "canonical_sha256": "5df61eb7e9f19b144b510ae6b4b87bdd35817ed952ba2e84fb1f7b3aa004be0a"
+ },
+ {
+  "file": "ls5_2.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 120,
+  "cliques12": 0,
+  "cocliques12": 192,
+  "canonical_sha256": "80f478f68f38687f8a1f6116e50bed67ad53a134a9977f2c7eb837f16aeb1929"
+ },
+ {
+  "file": "ls6_5.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "f3b5adaf9d077f7989ab54a73e9c14d59b34db437971b63d854634e105672d2c"
+ },
+ {
+  "file": "ls6_6.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 168,
+  "canonical_sha256": "fd974a751a38fd47f43848ba576cfc6750929364dd6a3c01a582591d0f701aa1"
+ },
+ {
+  "file": "ls6_7.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "a3e04853ba39b16a0d11f7ea0e3ac921c0792860656e6ce0860ad21e392487fe"
+ },
+ {
+  "file": "ls6_8.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "c13c5554e6ec5ab3ff164b70d4b054b8ad5b507aa284b35a7026dd4a56409542"
+ },
+ {
+  "file": "ls3_1.g6",
+  "source": [
+   "Y",
+   1,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 16264,
+  "canonical_sha256": "c6d2728d5b5143e74e871ded211619c86a03dd197b5cd6dc31761f0bfee486e6"
+ },
+ {
+  "file": "ls5_3.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 96,
+  "cliques12": 0,
+  "cocliques12": 192,
+  "canonical_sha256": "7f8608b1d9a8f33c7d44e179afd59f4182722c02f45e82556ef1fd3414011069"
+ },
+ {
+  "file": "ls6_9.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e6d10a30fc4bc103caa109e9422c8b7c5c84ad670572b9b489ba90ffbccd4b9c"
+ },
+ {
+  "file": "ls6_10.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 48,
+  "cliques12": 12,
+  "cocliques12": 168,
+  "canonical_sha256": "892c11e7a906016508bfcbe797e3bb3b22673bef883822cb648778ee4518761f"
+ },
+ {
+  "file": "ls6_11.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "a6e3d360b4dce90e3b26561f5651bbe87bbe64725157f1108add2185615094d0"
+ },
+ {
+  "file": "ls6_12.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "8a6350f349e158ae98c356779908d9c0d754cbdf950423c8916d4415eab34834"
+ },
+ {
+  "file": "ls3_2.g6",
+  "source": [
+   "Y",
+   2,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 16056,
+  "canonical_sha256": "99bb7255cdfd1cfe71ac67a7897117feb0232694041e5d7da7bb74e9df337a94"
+ },
+ {
+  "file": "ls6_13.g6",
+  "source": [
+   "Y",
+   3,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "6b862c8879b77864081b2ff9cfce73d4111c45dfd7a1da45b8e098004108111f"
+ },
+ {
+  "file": "ls6_14.g6",
+  "source": [
+   "Y",
+   3,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "194b42ab930a0649b446a91f22dc0e741606d59d4485e282edb06e2f7d0c4c04"
+ },
+ {
+  "file": "ls6_15.g6",
+  "source": [
+   "Y",
+   3,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "324376b999f389e3820ef1301a3a5692618bc0cfeb2ff99e8641805244827a62"
+ },
+ {
+  "file": "ls3_3.g6",
+  "source": [
+   "Y",
+   3,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 15904,
+  "canonical_sha256": "6b8372e8bfc7f014a6961967beb9b702280c2d307db10b3573c55a7520252905"
+ },
+ {
+  "file": "ls6_16.g6",
+  "source": [
+   "Y",
+   4,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "5aeef10a48328ffe95df3f19e73fe0746c34e86ee087f95295a5076d444d5ebb"
+ },
+ {
+  "file": "ls6_17.g6",
+  "source": [
+   "Y",
+   4,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "42fae18d5be176d986cfb85eaffe17a9f3509273ad2958c72538a43cb940b515"
+ },
+ {
+  "file": "ls6_18.g6",
+  "source": [
+   "Y",
+   4,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "955bc447ac7d2eaa035e5dd40afeae1aeb53df62cb27b07b8d32afff39c6c92e"
+ },
+ {
+  "file": "ls3_4.g6",
+  "source": [
+   "Y",
+   4,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 24,
+  "cliques12": 36,
+  "cocliques12": 17328,
+  "canonical_sha256": "01d73fb71e2ce45fa53140ea9e5b03e8f92098334908a360ff84ac822b1a6a8c"
+ },
+ {
+  "file": "ls6_19.g6",
+  "source": [
+   "Y",
+   5,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "08b34ff85724110977bfbf3a1f09b9ea186e9138d5a0d75deebbfd98021e413b"
+ },
+ {
+  "file": "ls6_20.g6",
+  "source": [
+   "Y",
+   5,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "f2b67521ec82dbcfadd5885b946650b8f7edcc023bd3fb2965230385ea2939ef"
+ },
+ {
+  "file": "ls6_21.g6",
+  "source": [
+   "Y",
+   5,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "923541f55d63ab6a7b3d6ea0f0934ce588a71a7cf0a0d86e1e41fbbd0eccb333"
+ },
+ {
+  "file": "ls3_5.g6",
+  "source": [
+   "Y",
+   5,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 36,
+  "cocliques12": 16764,
+  "canonical_sha256": "dbad1bc8890dba1a835cb1ad728dff1b994e4f7d26b7da7bd755383da31a461a"
+ },
+ {
+  "file": "ls5_4.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 480,
+  "cliques12": 0,
+  "cocliques12": 192,
+  "canonical_sha256": "80191825ba01a87f303f9d9432d934fb74b3e95e08e11a83802f2518c98997b4"
+ },
+ {
+  "file": "ls6_22.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "5e321f9cd9f9d3230202eb93be07ea031207127a39f1b4c697c3de97224590fe"
+ },
+ {
+  "file": "ls6_23.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 240,
+  "cliques12": 12,
+  "cocliques12": 168,
+  "canonical_sha256": "f6e755495c1c30cdc584aef96d207640580ed30d3631cdc189bbcefab65189ca"
+ },
+ {
+  "file": "ls6_24.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "56c30cabdbafc3d1e4dccd80ba36cb29327a7b840e3e3424e9b375c1ad775fb4"
+ },
+ {
+  "file": "ls6_25.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e9779199bbee34ac5496865104890a723f39c78ebfc462dac58d8f7969d5478f"
+ },
+ {
+  "file": "ls3_6.g6",
+  "source": [
+   "Y",
+   6,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 15968,
+  "canonical_sha256": "a78e1b593e6c57209007ae84cccddcbee08b1a6d7fa336917782b5932eb8715b"
+ },
+ {
+  "file": "ls6_26.g6",
+  "source": [
+   "Y",
+   7,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0d1923d283f570596f68676c9c085d09695724f162f4a1628b3313a5fe29a475"
+ },
+ {
+  "file": "ls6_27.g6",
+  "source": [
+   "Y",
+   7,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "c3474a0adff376df3908867c31c92f04e9015ff67b11185414072ecac0776887"
+ },
+ {
+  "file": "ls6_28.g6",
+  "source": [
+   "Y",
+   7,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "1c47aa5159f977a3599157f7c131202d0e2d44a709f90f70acdeb2a06ba3da1a"
+ },
+ {
+  "file": "ls3_7.g6",
+  "source": [
+   "Y",
+   7,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 36,
+  "cocliques12": 16212,
+  "canonical_sha256": "15e69215f6c78b6cdf34dd0dfe7a860e43d9e5928cec2d5884d4a22146e7643f"
+ },
+ {
+  "file": "ls6_29.g6",
+  "source": [
+   "Y",
+   8,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "32e557bbd5e8408b5a9d3a5fa5fa5734d1a405b1fcef576da047b3e1aefbbb29"
+ },
+ {
+  "file": "ls6_30.g6",
+  "source": [
+   "Y",
+   8,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "13482b99d2c6ef44b0a2814daceb1096ddab9e5d0cfbbc390cd57e8c07ea6f92"
+ },
+ {
+  "file": "ls6_31.g6",
+  "source": [
+   "Y",
+   8,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "ff0d352a22e35741f4a654c7ccde50cc8ad63c2a6953dfa4572d89260a1d2ba6"
+ },
+ {
+  "file": "ls3_8.g6",
+  "source": [
+   "Y",
+   8,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 16084,
+  "canonical_sha256": "4d5e4b28fd01e29bd4c8d5cf7e1475801df485c4058c4c02ab47f8e4604a1c44"
+ },
+ {
+  "file": "ls6_32.g6",
+  "source": [
+   "Y",
+   9,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "51ec05c4f31f1920ba8afc8bed3528ed731dc7e30ea15b5a7646d2bf307317a8"
+ },
+ {
+  "file": "ls6_33.g6",
+  "source": [
+   "Y",
+   9,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "58f28983a9490eb07eec529dabb9b0e2591fd8af58b2c69b3f31ee02665599c5"
+ },
+ {
+  "file": "ls6_34.g6",
+  "source": [
+   "Y",
+   9,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "7efdb1468d918ee8e42ddafcd0d36874a3a3349438625c89d2aecfacf4fe2644"
+ },
+ {
+  "file": "ls3_9.g6",
+  "source": [
+   "Y",
+   9,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 36,
+  "cocliques12": 16060,
+  "canonical_sha256": "a4968e2d52f5c774f9c5a287b6ca06ddd9aa4af7347858f5dde1af7a46f2e49e"
+ },
+ {
+  "file": "ls6_35.g6",
+  "source": [
+   "Y",
+   10,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "6d1fadbf6b60c39480ad9700d0bc28b70bf89963cb1bb26f708eb17f38dda767"
+ },
+ {
+  "file": "ls6_36.g6",
+  "source": [
+   "Y",
+   10,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "d10bbaec17152978b441c37e84e7a992f7ee0b7792844f2591ad84fc53ec9d89"
+ },
+ {
+  "file": "ls6_37.g6",
+  "source": [
+   "Y",
+   10,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "93ca4f5de6c7c2d2b3477062864921af973887bade16d600c10e125a5cc2db47"
+ },
+ {
+  "file": "ls3_10.g6",
+  "source": [
+   "Y",
+   10,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 36,
+  "cocliques12": 15816,
+  "canonical_sha256": "c85832a11a666343758da3a410579d510510eb6f9b2282614e742aeb26f4496d"
+ },
+ {
+  "file": "ls6_38.g6",
+  "source": [
+   "Y",
+   11,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "92417eae22f83a009d1f742b598f73688432ca959711dd434d9c7f7ef6f07fd0"
+ },
+ {
+  "file": "ls6_39.g6",
+  "source": [
+   "Y",
+   11,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "414d72cd622daa5ae6f6382ea8889c66fd39bd9242b4704669a478c87bb75b13"
+ },
+ {
+  "file": "ls6_40.g6",
+  "source": [
+   "Y",
+   11,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "ab32097e8f60e811fd4f0e5fbc7d365b0e6c211680e6bc68be170f28e6182d7b"
+ },
+ {
+  "file": "ls3_11.g6",
+  "source": [
+   "Y",
+   11,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 36,
+  "cocliques12": 16272,
+  "canonical_sha256": "25b37b5905a3e59d00e3312a6571e2cb0f21583d7a5134813d0e1ee701af5ada"
+ },
+ {
+  "file": "ls6_41.g6",
+  "source": [
+   "Y",
+   12,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0b1fc19426092ef7734024695e197c5df5cf527c3b3fb1c67392143c0fd2db5f"
+ },
+ {
+  "file": "ls6_42.g6",
+  "source": [
+   "Y",
+   12,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "c1b9530975a4d0638429605a01a5fde064cd832f3f113cc84bb54036c74b13ae"
+ },
+ {
+  "file": "ls6_43.g6",
+  "source": [
+   "Y",
+   12,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "bab7e2e0cf676bb695127ac8349d06bcab38eb5a9da464001b28df4cb79ae6e2"
+ },
+ {
+  "file": "ls3_12.g6",
+  "source": [
+   "Y",
+   12,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 16520,
+  "canonical_sha256": "e4709b81aebb20c58fe176e0a5659c13e16be51cba023c847c900aa450f68610"
+ },
+ {
+  "file": "ls6_44.g6",
+  "source": [
+   "Y",
+   13,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "5e610182285a0d1ac74894b7463a6ae12c08e500c9db9622446591b9afda8720"
+ },
+ {
+  "file": "ls6_45.g6",
+  "source": [
+   "Y",
+   13,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "564913ab0bc3d035703604005ca06f68a5ea66273df42b6e19268e6355b806d7"
+ },
+ {
+  "file": "ls6_46.g6",
+  "source": [
+   "Y",
+   13,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "92daa55327b00f0035104e8aacc7e6bcee842707b7073207359cf32eb0600f5e"
+ },
+ {
+  "file": "ls3_13.g6",
+  "source": [
+   "Y",
+   13,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 16184,
+  "canonical_sha256": "51918bbb5dfaf6fb4823b1b625d5c493add7c658aa05168eaba50c44a73141f8"
+ },
+ {
+  "file": "ls6_47.g6",
+  "source": [
+   "Y",
+   14,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "d94ae2735ca8c0706a450dd42f14b1cd9afd55906d74a516c9b88630ebdaafb6"
+ },
+ {
+  "file": "ls6_48.g6",
+  "source": [
+   "Y",
+   14,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "640c049ad67ea49ff9fc171e5f81d5a34f7a76c79a3cf3e191cad94a21592cac"
+ },
+ {
+  "file": "ls6_49.g6",
+  "source": [
+   "Y",
+   14,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "419cca2c312373cca4c6deb0b6589c372586f027b1ff1ffa7a1189bc3337d657"
+ },
+ {
+  "file": "ls3_14.g6",
+  "source": [
+   "Y",
+   14,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 16048,
+  "canonical_sha256": "70ac444d796004e0ce8139ea3c6e1ec5a131b4a7cd21be9a46b4bfcfc6369ab1"
+ },
+ {
+  "file": "ls6_50.g6",
+  "source": [
+   "Y",
+   15,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "1482b586b342a0d3c2da6b61bfbfed4ca704fc23d6a128bb6d9d29578f122c4e"
+ },
+ {
+  "file": "ls6_51.g6",
+  "source": [
+   "Y",
+   15,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "1f48614decf44fdb4140363783efbe2888dfa833a12f0b4972fbacb4aaf4f288"
+ },
+ {
+  "file": "ls6_52.g6",
+  "source": [
+   "Y",
+   15,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "ff24ca15a96ea851cb517ea16d18125bae9f171760f50f124cd3767e5dbe8057"
+ },
+ {
+  "file": "ls3_15.g6",
+  "source": [
+   "Y",
+   15,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 24,
+  "cliques12": 36,
+  "cocliques12": 14832,
+  "canonical_sha256": "aa4081e4ab2ceb8c539496f22ff1d04d598ee31c7c68c153995cb3098a8c1ca8"
+ },
+ {
+  "file": "ls6_53.g6",
+  "source": [
+   "Y",
+   16,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "701ac35efd133ef6ccdf7b0d4daf6f254b1c091a3bd13164360d440a52aa6748"
+ },
+ {
+  "file": "ls6_54.g6",
+  "source": [
+   "Y",
+   16,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0f55890190183556bbbd0ba061ccd4b7dd20b9fc64bd149c5aeeb58cd9a1d8a8"
+ },
+ {
+  "file": "ls6_55.g6",
+  "source": [
+   "Y",
+   16,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "ab3828abd7b72035d4176dfb60fb471573401fae1734d0a0eebe8012298105a9"
+ },
+ {
+  "file": "ls3_16.g6",
+  "source": [
+   "Y",
+   16,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 16248,
+  "canonical_sha256": "e3e4564f208e41f882e8fa810ccc8432e6087ff71c8a93e4d7870544caa3a0c0"
+ },
+ {
+  "file": "ls6_56.g6",
+  "source": [
+   "Y",
+   17,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "a202b6bb7a275fecc7c2d755d111c0b31e7e5fb9a44ad34596c75cd586536ee6"
+ },
+ {
+  "file": "ls6_57.g6",
+  "source": [
+   "Y",
+   17,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "4d27b83c5606bf6c80870b02df2547f46fc6780bd1aa75c92d451bbddff1831e"
+ },
+ {
+  "file": "ls6_58.g6",
+  "source": [
+   "Y",
+   17,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e581196e0c7c553ec561fb1055179e8a7393b8f01f04e12bb22bdd932c395525"
+ },
+ {
+  "file": "ls3_17.g6",
+  "source": [
+   "Y",
+   17,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 24,
+  "cliques12": 36,
+  "cocliques12": 14400,
+  "canonical_sha256": "02a932b6a27859d4537ff17c88d020e588a4a1f111ed6be8d783550f564cf320"
+ },
+ {
+  "file": "ls6_59.g6",
+  "source": [
+   "Y",
+   18,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e36ae60cc3a211c0abf15005a72b91ae47b0f166fccdb842cadac0697a61f205"
+ },
+ {
+  "file": "ls6_60.g6",
+  "source": [
+   "Y",
+   18,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "cd7740ca2dfe7c9f16a67032c0d0b94944d580cd5733e1ceac4b8571ddc7b7cf"
+ },
+ {
+  "file": "ls6_61.g6",
+  "source": [
+   "Y",
+   18,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "2c3201e7ad606c1ec64f7a191eecf233b59a5754a5161aa139b937a6fdc77b2e"
+ },
+ {
+  "file": "ls3_18.g6",
+  "source": [
+   "Y",
+   18,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 12,
+  "cliques12": 36,
+  "cocliques12": 15816,
+  "canonical_sha256": "2e52dc9884fe79001ab678a286cda7f37d85805945615e47adbdc7b8c7847ffb"
+ },
+ {
+  "file": "ls6_62.g6",
+  "source": [
+   "Y",
+   19,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "a309766d08c725e05b5c33094e0d26ff23599d1afcb6171f9cd4d3e5f2d2b54e"
+ },
+ {
+  "file": "ls6_63.g6",
+  "source": [
+   "Y",
+   19,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "9785dbb9a9c0a64f3bbeb20cdef87fb9557df43d48d108144c8003552b80590c"
+ },
+ {
+  "file": "ls6_64.g6",
+  "source": [
+   "Y",
+   19,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0e8b2b7164c758a0b3710dad131be3c9903304f2d94b811a4b6dea1a9cf8ae91"
+ },
+ {
+  "file": "ls3_19.g6",
+  "source": [
+   "Y",
+   19,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 2,
+  "cliques12": 36,
+  "cocliques12": 16024,
+  "canonical_sha256": "668a00ab6c0ae757a22737b6fb99510bb1aebeeeff16e5caef473ea338234d3d"
+ },
+ {
+  "file": "ls6_65.g6",
+  "source": [
+   "Y",
+   20,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "90f3919955dbdbcdff39623d2ae46b645f9bbf6487020f446282bf36288a8c26"
+ },
+ {
+  "file": "ls6_66.g6",
+  "source": [
+   "Y",
+   20,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "1f869ebbb65671e5570d83efe9dab97bffe37723156235b9a72c6dc1f71c1c88"
+ },
+ {
+  "file": "ls6_67.g6",
+  "source": [
+   "Y",
+   20,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "2c9282ba0e554953ccf58498caecb837542b7c23f40f87ac00eb61b2ab9adceb"
+ },
+ {
+  "file": "ls3_20.g6",
+  "source": [
+   "Y",
+   20,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 16304,
+  "canonical_sha256": "cc02630f398d37104c60a0152782ba2b7018ddf998103b954c6f5a14305db032"
+ },
+ {
+  "file": "ls6_68.g6",
+  "source": [
+   "Y",
+   21,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "1c13e72e5c8fcfff0bf63f7945cefdcaac9358d18fee568613588cb9d0270ec2"
+ },
+ {
+  "file": "ls6_69.g6",
+  "source": [
+   "Y",
+   21,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "8a051378f6f47658d5d9582c6e934fbcc27cd96df5074e2802665c9f61f38e97"
+ },
+ {
+  "file": "ls6_70.g6",
+  "source": [
+   "Y",
+   21,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "ef7f492aba3b4fad355effc5d7bb2b718dcae75d3691121c417ce6382a5c94e5"
+ },
+ {
+  "file": "ls3_21.g6",
+  "source": [
+   "Y",
+   21,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 36,
+  "cocliques12": 16272,
+  "canonical_sha256": "da0de566ba3f035951644232296e05f8e7da791ef40205b37d89d6be827ca01b"
+ },
+ {
+  "file": "ls6_71.g6",
+  "source": [
+   "Y",
+   22,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "a1fdb5c8e4f3c174617d058ed370e6e562e8839882106f9320d2c15d041de43d"
+ },
+ {
+  "file": "ls6_72.g6",
+  "source": [
+   "Y",
+   22,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "77659797fb186bfb1db3b54a41e9be01d1f408f7d0ad2fa421a4a46a012fb763"
+ },
+ {
+  "file": "ls6_73.g6",
+  "source": [
+   "Y",
+   22,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "7ba65d8341d071309c8501c5874120d98b6c7f7da8a9aefe3d60401c91e62a84"
+ },
+ {
+  "file": "ls3_22.g6",
+  "source": [
+   "Y",
+   22,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 4,
+  "cliques12": 36,
+  "cocliques12": 15992,
+  "canonical_sha256": "c9ecd74b4cfcc86f145693bf298f74f789d10764d675a61cadebe90bb8833ee9"
+ },
+ {
+  "file": "ls6_74.g6",
+  "source": [
+   "Y",
+   23,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "2a3916d4a2d0247017bab32cb2c915e15c6df4aa00699f898313dc04d2262b8b"
+ },
+ {
+  "file": "ls6_75.g6",
+  "source": [
+   "Y",
+   23,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "6566e4b6874d265eb78186cc51d7df4dc4093f9a4b8c40f0ea27d3e277523817"
+ },
+ {
+  "file": "ls6_76.g6",
+  "source": [
+   "Y",
+   23,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "31b882946e04499d7893dc386df0e09906bdac7e78d2100af5d88d71c3ad8106"
+ },
+ {
+  "file": "ls3_23.g6",
+  "source": [
+   "Y",
+   23,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 6,
+  "cliques12": 36,
+  "cocliques12": 15852,
+  "canonical_sha256": "17e4a673d96c92863dd9891f5ee364c962d3a2a0ed735070ee70b4ac0aaf7755"
+ },
+ {
+  "file": "ls6_77.g6",
+  "source": [
+   "Y",
+   24,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "54f329480f58d399cb9b643d0495f99b5e1d3c6d26ea99a0c9d8c188ac88110a"
+ },
+ {
+  "file": "ls6_78.g6",
+  "source": [
+   "Y",
+   24,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "6c1533ec9ba76efabdf8b941493bef086351d0e3b04eb9eb6ed186694a4ec99b"
+ },
+ {
+  "file": "ls6_79.g6",
+  "source": [
+   "Y",
+   24,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e45a2602c35790a5de5582a051e494188c2767cea05fc1a9af7e4e0d4f35a147"
+ },
+ {
+  "file": "ls3_24.g6",
+  "source": [
+   "Y",
+   24,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 36,
+  "cocliques12": 16880,
+  "canonical_sha256": "36cbcdcde78cc5c4328de624fe64bfd77e1cad0db8e05c87fe3892a80c2a64a4"
+ },
+ {
+  "file": "ls6_80.g6",
+  "source": [
+   "Y",
+   25,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "c327200ff6e503856e53a4a5c3d9070eb2b30bdf84384b7443c1fe3ce8a88b46"
+ },
+ {
+  "file": "ls6_81.g6",
+  "source": [
+   "Y",
+   25,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "152a62d06761fa60461d30541d999737e200c4d41fffb11cf6341b3c149f95a3"
+ },
+ {
+  "file": "ls6_82.g6",
+  "source": [
+   "Y",
+   25,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "0eb1fe12668b59be897c99564852b6eeb3535ed6a31179ecfbbfe8782b14838c"
+ },
+ {
+  "file": "ls3_25.g6",
+  "source": [
+   "Y",
+   25,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 120,
+  "cliques12": 36,
+  "cocliques12": 15600,
+  "canonical_sha256": "3d59c5b339133951b8bd1f8a7845d7fc4ec801e92e0ce4751b6bb1f55f670494"
+ },
+ {
+  "file": "ls6_83.g6",
+  "source": [
+   "Y",
+   26,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "2a2e33da3661743687494dd856554b6e53fde470bb662547f06ccc8efa0706d2"
+ },
+ {
+  "file": "ls6_84.g6",
+  "source": [
+   "Y",
+   26,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "8901ffc656902a89905d95c4af06672d1e451252c778ba0efb6df4e0cf0bde94"
+ },
+ {
+  "file": "ls6_85.g6",
+  "source": [
+   "Y",
+   26,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "e4fb770847edbf5eda20c0b4d47c1d0eff91c66e16c85db940b9b87f09f1e38e"
+ },
+ {
+  "file": "ls3_26.g6",
+  "source": [
+   "Y",
+   26,
+   [
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "automorphisms": 10,
+  "cliques12": 36,
+  "cocliques12": 16780,
+  "canonical_sha256": "9121943a05cbe863c5b440b02f376f0ab0d662de1be0227e2dbfde064cbe3351"
+ },
+ {
+  "file": "ls6_86.g6",
+  "source": [
+   "Y",
+   27,
+   [
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "9159d99e366a16b06834bfe4bf2300539f044b5482646316d3b0d863f5005eca"
+ },
+ {
+  "file": "ls6_87.g6",
+  "source": [
+   "Y",
+   27,
+   [
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "483eadd830076b9c46ebfeb38c142a9d7b8d127f8a2c4de626a05b598aba5c74"
+ },
+ {
+  "file": "ls6_88.g6",
+  "source": [
+   "Y",
+   27,
+   [
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "automorphisms": 60,
+  "cliques12": 12,
+  "cocliques12": 24,
+  "canonical_sha256": "7b595d942a810d958f772e73b6aa62c9a249e47ae2c2b643984019cb8d720775"
+ }
+]

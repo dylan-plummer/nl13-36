@@ -1,0 +1,7 @@
+|Aut(Y)| = 660
+rep 11 220 OPTIMAL 44s
+rep 0 220 OPTIMAL 58s
+transport agrees with direct enumeration at 3 random vertices
+compat built 67s, mean density 0.0992
+AC: survives domain sizes min/max 220 220
+MAC search: NO SOLUTION (complete) nodes 1 13s

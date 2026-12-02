@@ -1,0 +1,3 @@
+y=0: consistent mod 2,3,5,7,11,13 (no modular certificate)
+y=5: consistent mod 2,3,5,7,11,13 (no modular certificate)
+y=6: consistent mod 2,3,5,7,11,13 (no modular certificate)

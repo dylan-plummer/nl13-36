@@ -1,0 +1,134 @@
+SUB 1 order 432 norbits 1 transitive true name (C3 x C3) : (C2 x S4) | vars 3 eqs 6 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 2 order 216 norbits 1 transitive true name (C3 x C3) : S4 | vars 3 eqs 9 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 3 order 216 norbits 1 transitive true name (C3 x C3) : S4 | vars 3 eqs 9 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 4 order 216 norbits 1 transitive true name (C3 x C3) : (C2 x A4) | vars 4 eqs 7 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 5 order 144 norbits 1 transitive true name (C3 x C3) : (C2 x D8) | vars 6 eqs 12 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 6 order 144 norbits 2 transitive false name S4 x S3 | vars 6 eqs 15 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 7 order 108 norbits 2 transitive false name ((C3 x C3) : C3) : (C2 x C2) | vars 6 eqs 18 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 8 order 108 norbits 1 transitive true name (C2 x C2) : ((C3 x C3) : C3) | vars 4 eqs 13 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 9 order 72 norbits 1 transitive true name (C3 x C3) : (C4 x C2) | vars 7 eqs 19 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 10 order 72 norbits 1 transitive true name C3 x ((C6 x C2) : C2) | vars 6 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 11 order 72 norbits 2 transitive false name A4 x S3 | vars 8 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 12 order 72 norbits 3 transitive false name (C3 x A4) : C2 | vars 9 eqs 27 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 13 order 72 norbits 1 transitive true name C3 x S4 | vars 6 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 14 order 72 norbits 1 transitive true name C3 x ((C6 x C2) : C2) | vars 6 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 15 order 72 norbits 1 transitive true name (C6 x S3) : C2 | vars 9 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 16 order 72 norbits 1 transitive true name C2 x C2 x ((C3 x C3) : C2) | vars 10 eqs 19 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 17 order 72 norbits 1 transitive true name (C6 x S3) : C2 | vars 9 eqs 20 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 18 order 72 norbits 2 transitive false name C3 x S4 | vars 7 eqs 22 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 19 order 72 norbits 2 transitive false name C2 x S3 x S3 | vars 9 eqs 24 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 20 order 54 norbits 2 transitive false name (C3 x C3) : C6 | vars 9 eqs 29 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 21 order 54 norbits 2 transitive false name (C3 x C3) : C6 | vars 8 eqs 26 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 22 order 54 norbits 2 transitive false name ((C3 x C3) : C3) : C2 | vars 9 eqs 29 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 23 order 48 norbits 3 transitive false name C2 x S4 | vars 12 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 24 order 48 norbits 2 transitive false name D8 x S3 | vars 12 eqs 32 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 25 order 48 norbits 2 transitive false name D8 x S3 | vars 12 eqs 32 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 26 order 36 norbits 1 transitive true name C3 x A4 | vars 10 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 27 order 36 norbits 2 transitive false name S3 x S3 | vars 15 eqs 40 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 28 order 36 norbits 1 transitive true name C6 x C6 | vars 10 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 29 order 36 norbits 1 transitive true name C2 x ((C3 x C3) : C2) | vars 16 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 30 order 36 norbits 2 transitive false name C6 x S3 | vars 12 eqs 40 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 31 order 36 norbits 1 transitive true name C3 x (C3 : C4) | vars 10 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 32 order 36 norbits 2 transitive false name C6 x S3 | vars 12 eqs 40 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 33 order 36 norbits 3 transitive false name C3 x A4 | vars 12 eqs 39 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 34 order 36 norbits 1 transitive true name C3 x (C3 : C4) | vars 10 eqs 35 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 35 order 36 norbits 4 transitive false name S3 x S3 | vars 15 eqs 47 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 36 order 36 norbits 3 transitive false name S3 x S3 | vars 13 eqs 43 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 37 order 36 norbits 2 transitive false name C2 x ((C3 x C3) : C2) | vars 14 eqs 38 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 38 order 27 norbits 2 transitive false name (C3 x C3) : C3 | vars 14 eqs 48 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 39 order 24 norbits 2 transitive false name C4 x S3 | vars 17 eqs 54 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 40 order 24 norbits 2 transitive false name C3 x D8 | vars 16 eqs 55 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 41 order 24 norbits 3 transitive false name D24 | vars 21 eqs 60 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 42 order 24 norbits 3 transitive false name (C6 x C2) : C2 | vars 18 eqs 60 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 43 order 24 norbits 4 transitive false name C2 x C2 x S3 | vars 21 eqs 64 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 44 order 24 norbits 3 transitive false name S4 | vars 18 eqs 60 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 45 order 24 norbits 4 transitive false name C2 x C2 x S3 | vars 21 eqs 64 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 46 order 24 norbits 2 transitive false name (C6 x C2) : C2 | vars 19 eqs 55 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 47 order 24 norbits 2 transitive false name (C6 x C2) : C2 | vars 19 eqs 55 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 48 order 24 norbits 2 transitive false name C2 x C2 x S3 | vars 20 eqs 54 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 49 order 24 norbits 3 transitive false name D24 | vars 21 eqs 60 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 50 order 24 norbits 2 transitive false name C4 x S3 | vars 17 eqs 54 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 51 order 24 norbits 4 transitive false name S4 | vars 19 eqs 62 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 52 order 24 norbits 3 transitive false name C2 x A4 | vars 18 eqs 55 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 53 order 24 norbits 4 transitive false name S4 | vars 19 eqs 62 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 54 order 24 norbits 3 transitive false name (C6 x C2) : C2 | vars 18 eqs 60 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 55 order 24 norbits 2 transitive false name C3 x D8 | vars 16 eqs 55 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 56 order 24 norbits 2 transitive false name C2 x C2 x S3 | vars 20 eqs 54 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 57 order 18 norbits 4 transitive false name C3 x S3 | vars 22 eqs 74 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 58 order 18 norbits 3 transitive false name C3 x S3 | vars 22 eqs 75 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 59 order 18 norbits 2 transitive false name (C3 x C3) : C2 | vars 26 eqs 70 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 60 order 18 norbits 2 transitive false name C6 x C3 | vars 20 eqs 70 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 61 order 18 norbits 4 transitive false name C3 x S3 | vars 23 eqs 77 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 62 order 18 norbits 4 transitive false name (C3 x C3) : C2 | vars 22 eqs 76 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 63 order 18 norbits 3 transitive false name C3 x S3 | vars 22 eqs 75 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 64 order 18 norbits 6 transitive false name (C3 x C3) : C2 | vars 27 eqs 87 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 65 order 18 norbits 3 transitive false name C3 x S3 | vars 22 eqs 75 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 66 order 16 norbits 4 transitive false name C2 x D8 | vars 28 eqs 87 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 67 order 12 norbits 3 transitive false name D12 | vars 36 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 68 order 12 norbits 3 transitive false name C3 : C4 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 69 order 12 norbits 3 transitive false name D12 | vars 36 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 70 order 12 norbits 4 transitive false name D12 | vars 34 eqs 108 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 71 order 12 norbits 3 transitive false name D12 | vars 36 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 72 order 12 norbits 6 transitive false name D12 | vars 36 eqs 120 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 73 order 12 norbits 4 transitive false name D12 | vars 34 eqs 108 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 74 order 12 norbits 3 transitive false name C3 : C4 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 75 order 12 norbits 7 transitive false name D12 | vars 37 eqs 122 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 76 order 12 norbits 6 transitive false name D12 | vars 36 eqs 120 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 77 order 12 norbits 5 transitive false name A4 | vars 32 eqs 109 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 78 order 12 norbits 3 transitive false name C6 x C2 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 79 order 12 norbits 4 transitive false name D12 | vars 34 eqs 108 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 80 order 12 norbits 3 transitive false name C12 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 81 order 12 norbits 4 transitive false name C6 x C2 | vars 32 eqs 110 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 82 order 12 norbits 3 transitive false name C6 x C2 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 83 order 12 norbits 5 transitive false name D12 | vars 37 eqs 115 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 84 order 12 norbits 6 transitive false name D12 | vars 35 eqs 118 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 85 order 12 norbits 4 transitive false name C6 x C2 | vars 32 eqs 110 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 86 order 12 norbits 6 transitive false name D12 | vars 35 eqs 118 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 87 order 12 norbits 5 transitive false name D12 | vars 37 eqs 115 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 88 order 12 norbits 3 transitive false name A4 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 89 order 12 norbits 3 transitive false name C12 | vars 30 eqs 105 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 90 order 9 norbits 6 transitive false name C3 x C3 | vars 42 eqs 144 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 91 order 9 norbits 4 transitive false name C3 x C3 | vars 40 eqs 140 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 92 order 9 norbits 4 transitive false name C3 x C3 | vars 40 eqs 140 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 93 order 8 norbits 6 transitive false name D8 | vars 48 eqs 165 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 94 order 8 norbits 8 transitive false name C2 x C2 x C2 | vars 53 eqs 174 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 95 order 8 norbits 5 transitive false name C4 x C2 | vars 47 eqs 159 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 96 order 8 norbits 6 transitive false name D8 | vars 51 eqs 165 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 97 order 8 norbits 6 transitive false name D8 | vars 51 eqs 165 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 98 order 8 norbits 6 transitive false name D8 | vars 48 eqs 165 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 99 order 8 norbits 5 transitive false name C2 x C2 x C2 | vars 50 eqs 159 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 100 order 6 norbits 8 transitive false name C6 | vars 62 eqs 214 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 101 order 6 norbits 10 transitive false name S3 | vars 67 eqs 227 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 102 order 6 norbits 7 transitive false name C6 | vars 62 eqs 215 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 103 order 6 norbits 6 transitive false name C6 | vars 60 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 104 order 6 norbits 6 transitive false name C6 | vars 60 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 105 order 6 norbits 9 transitive false name S3 | vars 66 eqs 225 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 106 order 6 norbits 7 transitive false name C6 | vars 62 eqs 215 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 107 order 6 norbits 9 transitive false name S3 | vars 66 eqs 225 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 108 order 6 norbits 6 transitive false name C6 | vars 60 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 109 order 6 norbits 6 transitive false name S3 | vars 66 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 110 order 6 norbits 9 transitive false name S3 | vars 66 eqs 225 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 111 order 6 norbits 10 transitive false name S3 | vars 67 eqs 227 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 112 order 6 norbits 6 transitive false name S3 | vars 66 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 113 order 6 norbits 6 transitive false name S3 | vars 66 eqs 210 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 114 order 6 norbits 8 transitive false name S3 | vars 62 eqs 216 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 115 order 6 norbits 8 transitive false name S3 | vars 62 eqs 216 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 116 order 4 norbits 12 transitive false name C2 x C2 | vars 96 eqs 330 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 117 order 4 norbits 9 transitive false name C2 x C2 | vars 90 eqs 315 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 118 order 4 norbits 9 transitive false name C4 | vars 90 eqs 315 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 119 order 4 norbits 10 transitive false name C2 x C2 | vars 94 eqs 318 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 120 order 4 norbits 13 transitive false name C2 x C2 | vars 97 eqs 333 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 121 order 4 norbits 9 transitive false name C2 x C2 | vars 96 eqs 315 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 122 order 4 norbits 12 transitive false name C2 x C2 | vars 99 eqs 330 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.0s
+SUB 123 order 4 norbits 9 transitive false name C4 | vars 90 eqs 315 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 124 order 4 norbits 12 transitive false name C2 x C2 | vars 96 eqs 330 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 125 order 3 norbits 12 transitive false name C3 | vars 120 eqs 420 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.2s
+SUB 126 order 3 norbits 12 transitive false name C3 | vars 120 eqs 420 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 127 order 3 norbits 14 transitive false name C3 | vars 122 eqs 424 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 128 order 3 norbits 12 transitive false name C3 | vars 120 eqs 420 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 129 order 2 norbits 21 transitive false name C2 | vars 186 eqs 645 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 130 order 2 norbits 18 transitive false name C2 | vars 186 eqs 630 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.2s
+SUB 131 order 2 norbits 20 transitive false name C2 | vars 182 eqs 636 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 132 order 2 norbits 21 transitive false name C2 | vars 186 eqs 645 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.1s
+SUB 133 order 2 norbits 18 transitive false name C2 | vars 180 eqs 630 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.3s
+SUB 134 order 1 norbits 36 transitive false name 1 | vars 360 eqs 1260 | INFEASIBLE solutions 0 complete True | U srg 0 | valid splits 0 | 0.6s

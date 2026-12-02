@@ -1,0 +1,14 @@
+orbitals: 8 sizes/144: [1, 13, 13, 13, 13, 13, 39, 39]
+class 0: valency 26 paired 1,4
+class 1: valency 26 paired 2,5
+class 2: valency 13 symmetric
+class 3: valency 39 symmetric
+class 4: valency 39 symmetric
+srg unions: 2
+fusion schemes: 2
+BR182_1 |D| = 39 srg: (144, 39, 6, 12)
+BR182_2 |D| = 39 srg: (144, 39, 6, 12)
+BR182_3 |D| = 39 srg: (144, 39, 6, 12)
+BR68_1 |D| = 52 srg: (144, 52, 16, 20)
+BR126_1 |D| = 52 srg: (144, 52, 16, 20)
+hosts: {'L33_3': (144, 39, 6, 12), 'L33_0124': (144, 104, 76, 72), 'BR182_1': (144, 39, 6, 12), 'BR182_2': (144, 39, 6, 12), 'BR182_3': (144, 39, 6, 12), 'BR68_1': (144, 52, 16, 20), 'BR126_1': (144, 52, 16, 20)}

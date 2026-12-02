@@ -1,0 +1,50 @@
+X: |Aut|=190080 12-cocliques=432 spreads=287720 orthogonal pairs=2939920 nets=288 net orbits=1 orbit sizes=[288]  [3861s]
+   nets of X lead to (net orbits): {'Y': 1} ; (nets): {'Y': 288}
+Y: |Aut|=660 12-cocliques=300 spreads=290205 orthogonal pairs=294165 nets=3961 net orbits=28 orbit sizes=[1, 11, 11, 55, 55, 55, 55, 55, 55, 66, 66, 66, 110, 110, 110, 110, 165, 165, 165, 165, 165, 165, 330, 330, 330, 330, 330, 330]  [7507s]
+   nets of Y lead to (net orbits): {'X': 1, 'W1': 11, 'W2': 11, 'W3': 5} ; (nets): {'X': 1, 'W1': 1584, 'W2': 1980, 'W3': 396}
+W1: |Aut|=120 12-cocliques=192 spreads=420 orthogonal pairs=707 nets=288 net orbits=11 orbit sizes=[2, 2, 10, 12, 12, 20, 20, 30, 60, 60, 60]  [7508s]
+   nets of W1 lead to (net orbits): {'Y': 11} ; (nets): {'Y': 288}
+W2: |Aut|=96 12-cocliques=192 spreads=416 orthogonal pairs=703 nets=288 net orbits=11 orbit sizes=[8, 8, 16, 16, 24, 24, 24, 24, 48, 48, 48]  [7509s]
+   nets of W2 lead to (net orbits): {'Y': 11} ; (nets): {'Y': 288}
+W3: |Aut|=480 12-cocliques=192 spreads=418 orthogonal pairs=703 nets=288 net orbits=5 orbit sizes=[40, 40, 40, 48, 120]  [7510s]
+   nets of W3 lead to (net orbits): {'Y': 5} ; (nets): {'Y': 288}
+closure: hosts found = 5 {'X': 190080, 'Y': 660, 'W1': 120, 'W2': 96, 'W3': 480}
+   deposit closure_Z2 is our host W1
+   deposit closure_Z3 is our host W2
+   deposit closure_Z4 is our host W3
+every net of a host other than Y leads to Y: True ; no net of Y leads to Y: True
+Prop 5.2: decomposition classes (net orbits of Y): 28 ; isomorphism classes of F': 27
+  F' class 0: |Aut F'|=1320 classes of decompositions here=2 labelled constituents=48 labelled decompositions=24 balanced quadruples=300 unpaired=0 orbits: first kind 2, second kind 6  [7609s]
+  F' class 1: |Aut F'|=120 classes of decompositions here=1 labelled constituents=4 labelled decompositions=2 balanced quadruples=3 unpaired=0 orbits: first kind 1, second kind 1  [7637s]
+  F' class 2: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7650s]
+  F' class 3: |Aut F'|=24 classes of decompositions here=1 labelled constituents=4 labelled decompositions=2 balanced quadruples=3 unpaired=0 orbits: first kind 1, second kind 1  [7676s]
+  F' class 4: |Aut F'|=6 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7689s]
+  F' class 5: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7702s]
+  F' class 6: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7715s]
+  F' class 7: |Aut F'|=24 classes of decompositions here=1 labelled constituents=4 labelled decompositions=2 balanced quadruples=3 unpaired=0 orbits: first kind 1, second kind 1  [7741s]
+  F' class 8: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7756s]
+  F' class 9: |Aut F'|=12 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7772s]
+  F' class 10: |Aut F'|=12 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7786s]
+  F' class 11: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7799s]
+  F' class 12: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7812s]
+  F' class 13: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7826s]
+  F' class 14: |Aut F'|=2 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7839s]
+  F' class 15: |Aut F'|=12 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7853s]
+  F' class 16: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7868s]
+  F' class 17: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7884s]
+  F' class 18: |Aut F'|=6 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7899s]
+  F' class 19: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7914s]
+  F' class 20: |Aut F'|=6 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7929s]
+  F' class 21: |Aut F'|=6 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7944s]
+  F' class 22: |Aut F'|=10 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7960s]
+  F' class 23: |Aut F'|=4 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7975s]
+  F' class 24: |Aut F'|=10 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [7989s]
+  F' class 25: |Aut F'|=24 classes of decompositions here=1 labelled constituents=4 labelled decompositions=2 balanced quadruples=3 unpaired=0 orbits: first kind 1, second kind 1  [8015s]
+  F' class 26: |Aut F'|=10 classes of decompositions here=1 labelled constituents=2 labelled decompositions=1 balanced quadruples=1 unpaired=0 orbits: first kind 1, second kind 0  [8028s]
+Prop 5.2 totals: orbits of first kind 28 ; of second kind 10 ; unpaired balanced quadruples 0
+distinct 4-clique distributions among all lifts: 38
+first-kind classes: 28 ['nl13_0', 'nl13_10', 'nl13_11', 'nl13_12', 'nl13_13', 'nl13_14', 'nl13_15', 'nl13_16', 'nl13_17', 'nl13_19', 'nl13_2', 'nl13_20', 'nl13_22', 'nl13_23', 'nl13_24', 'nl13_25', 'nl13_26', 'nl13_27', 'nl13_28', 'nl13_29', 'nl13_3', 'nl13_31', 'nl13_32', 'nl13_4', 'nl13_5', 'nl13_6', 'nl13_8', 'nl13_9']
+second-kind classes: 10 ['nl13_1', 'nl13_18', 'nl13_21', 'nl13_30', 'nl13_33', 'nl13_34', 'nl13_35', 'nl13_36', 'nl13_37', 'nl13_7']
+classes both kinds: []
+lifts not among the deposit's 38: 0 ; deposit graphs not reached: []
+DONE 8028s

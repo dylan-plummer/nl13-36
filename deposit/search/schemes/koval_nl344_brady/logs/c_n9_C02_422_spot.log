@@ -1,0 +1,4 @@
+B = GF81_C02 (81, 40, 19, 20) type (-4, -2, -2) {'mV': -2, 'kU': 20, 'lamU': 1, 'muU': 6}
+y=1 candidates=18 status=OPTIMAL complete=True wall=0.08s
+y=40 candidates=18 status=OPTIMAL complete=True wall=0.13s
+ALL COMPLETE total 1.5s

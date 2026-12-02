@@ -1,0 +1,5 @@
+F 33 [-3.  9. 33.]
+X 55 [-5.  7. 55.]
+Y 55 [-5.  7. 55.]
+rebuilt: srg(1296,481,172,182) OK
+identical to stored g6: True

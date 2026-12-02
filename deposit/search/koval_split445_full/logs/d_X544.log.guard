@@ -1,0 +1,10 @@
+23:24:00 load 5.63 >= 5, waiting
+23:25:00 load 5.41 >= 5, waiting
+23:26:00 load 5.46 >= 5, waiting
+23:27:01 load 5.50 >= 5, waiting
+23:28:01 load 5.30 >= 5, waiting
+23:29:01 load 5.11 >= 5, waiting
+23:30:01 load 5.13 >= 5, waiting
+23:31:01 load 5.10 >= 5, waiting
+23:32:01 load 5.08 >= 5, waiting
+23:33:01 start at load 4.99

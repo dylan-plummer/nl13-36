@@ -1,0 +1,5 @@
+04:17:42 step gcc3
+04:17:43 step d3_ctl_X535
+04:21:45 step d3_ctl_Y544
+04:36:21 step d3_Z4
+04:36:51 phase3 KILLED by me after DFS3 controls: correct (X535 12, Y 220 agree) but 60-75x slower than DFS2 (7.0M / 29.0M nodes) -> useless for Z2/Z3; budget

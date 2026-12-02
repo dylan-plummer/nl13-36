@@ -1,0 +1,3 @@
+subset K=40 seed=1 S=[0, 1, 2, 3, 4, 8, 14, 17, 25, 28, 29, 30, 31, 35, 41, 49, 54, 55, 66, 68, 70, 76, 84, 88, 93, 98, 100, 103, 111, 115, 116, 118, 120, 121, 125, 126, 127, 137, 138, 143]
+unfixed sub-model: OPTIMAL 1.4s
+VERDICT UNDECIDED on this subset (OPTIMAL)

@@ -1,0 +1,4 @@
+GF16_C0 1 orbit; grpsize=1920; 5 gens; 17 nodes; maxlev=5 gens 5 orbit sizes [16]
+GF81_C0 1 orbit; grpsize=233280; 8 gens; 30 nodes; maxlev=6 gens 8 orbit sizes [81]
+GF81_C01 1 orbit; grpsize=38880; 5 gens; 12 nodes; maxlev=4 gens 5 orbit sizes [81]
+GF81_C02 1 orbit; grpsize=12960; 4 gens; 12 nodes; maxlev=4 gens 4 orbit sizes [81]

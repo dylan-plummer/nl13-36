@@ -1,0 +1,3 @@
+B = X (144, 55, 22, 20) type (5, 4, 4) {'mV': 4, 'kU': 44, 'lamU': 16, 'muU': 12}
+y=0 candidates=0 status=INFEASIBLE complete=True wall=26.92s
+ALL COMPLETE total 28.6s

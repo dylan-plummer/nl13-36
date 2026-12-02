@@ -1,0 +1,3 @@
+B = X (144, 55, 22, 20) type (5, 5, 3) {'mV': 3, 'kU': 55, 'lamU': 22, 'muU': 20}
+y=0 candidates=12 status=OPTIMAL complete=True wall=18.01s
+ALL COMPLETE total 18.7s

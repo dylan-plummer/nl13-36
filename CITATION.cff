@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these graphs or programs, please cite the note."
+title: "New strongly regular graphs of negative Latin square type NL_13(36)"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: "Plummer"
+    given-names: "Dylan"
+    affiliation: "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA"
+    orcid: "https://orcid.org/0000-0002-8901-5369"
+  - family-names: "Kovaľ"
+    given-names: "Anton"
+    affiliation: "AI Lead, VÚB banka, Bratislava, Slovakia"
+    orcid: "https://orcid.org/0009-0009-3182-6626"
+repository-code: "https://github.com/dylan-plummer/nl13-36"

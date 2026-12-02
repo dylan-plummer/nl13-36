@@ -1,0 +1,6 @@
+18:01:32 load 5.17 >= 5, waiting
+18:02:31 load 5.25 >= 5, waiting
+18:03:31 load 5.81 >= 5, waiting
+18:04:31 load 5.42 >= 5, waiting
+18:05:31 load 5.55 >= 5, waiting
+18:06:31 start at load 4.89

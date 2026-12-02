@@ -1,0 +1,6 @@
+domain sizes: min 18 max 18 total 1458
+compat built 0.2s
+root AC: True; alive after root AC: total 1458
+VERDICT COMPLETE: exactly 2 solutions nodes 3 time 0.7s
+solution 0 exact check failures: []
+solution 1 exact check failures: []

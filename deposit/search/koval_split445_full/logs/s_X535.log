@@ -1,0 +1,4 @@
+model: 1728 literals, 247104 support clauses
+STATUS OPTIMAL wall 16.6s
+exact check failures: []
+VERDICT FOUND

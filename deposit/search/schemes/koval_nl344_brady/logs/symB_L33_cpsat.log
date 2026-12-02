@@ -1,0 +1,12 @@
+SUB 1 order 11232 norbits 1 transitive true name PSL(3,3) : C2 | vars 4 eqs 5 | OPTIMAL solutions 2 complete True | U srg 0 | valid splits 0 | 0.2s
+SUB 2 order 5616 norbits 1 transitive true name PSL(3,3) | vars 4 eqs 7 | OPTIMAL solutions 2 complete True | U srg 0 | valid splits 0 | 0.2s
+SUB 3 order 432 norbits 1 transitive true name (C3 x C3) : GL(2,3) | vars 24 eqs 51 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 0.3s
+SUB 4 order 216 norbits 2 transitive false name ((C3 x C3) : C3) : D8 | vars 48 eqs 102 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 0.5s
+SUB 5 order 216 norbits 2 transitive false name (C3 x C3) : SL(2,3) | vars 40 eqs 102 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 0.6s
+SUB 6 order 144 norbits 1 transitive true name (C3 x C3) : QD16 | vars 59 eqs 143 | OPTIMAL solutions 8 complete True | U srg 0 | valid splits 0 | 2.5s
+SUB 7 order 108 norbits 2 transitive false name ((C3 x C3) : C3) : (C2 x C2) | vars 83 eqs 194 | OPTIMAL solutions 12 complete True | U srg 0 | valid splits 0 | 7.9s
+SUB 8 order 108 norbits 4 transitive false name ((C3 x C3) : C3) : (C2 x C2) | vars 88 eqs 204 | OPTIMAL solutions 8 complete True | U srg 0 | valid splits 0 | 2.9s
+SUB 9 order 108 norbits 2 transitive false name ((C3 x C3) : C3) : C4 | vars 75 eqs 194 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 2.4s
+SUB 10 order 96 norbits 3 transitive false name ((C4 x C2) : C2) : S3 | vars 98 eqs 225 | OPTIMAL solutions 4 complete True | U srg 0 | valid splits 0 | 3.8s
+SUB 11 order 78 norbits 6 transitive false name C13 : C6 | vars 114 eqs 284 | OPTIMAL solutions 2 complete True | U srg 0 | valid splits 0 | 13.3s
+SUB 12 order 72 norbits 2 transitive false name (S3 x S3) : C2 | vars 118 eqs 286 | FEASIBLE solutions 20 complete False | U srg 0 | valid splits 0 | 120.6s

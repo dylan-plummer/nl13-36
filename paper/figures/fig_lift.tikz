@@ -1,0 +1,69 @@
+\begin{tikzpicture}[font=\small]
+\fill[pA!25] (0.000,0.000) rectangle ++(0.360,0.360);
+\fill[pA!55] (0.000,0.360) rectangle ++(0.360,0.360);
+\fill[pA!90] (0.000,0.720) rectangle ++(0.360,0.360);
+\fill[pA!25] (0.360,0.000) rectangle ++(0.360,0.360);
+\fill[pA!55] (0.360,0.360) rectangle ++(0.360,0.360);
+\fill[pA!90] (0.360,0.720) rectangle ++(0.360,0.360);
+\fill[pA!25] (0.720,0.000) rectangle ++(0.360,0.360);
+\fill[pA!55] (0.720,0.360) rectangle ++(0.360,0.360);
+\fill[pA!90] (0.720,0.720) rectangle ++(0.360,0.360);
+\draw[white,line width=0.8pt,step=0.36,shift={(0.000,0)}] (0,0) grid (1.080,1.080);
+\node[pA] at (0.540,-0.3) {$L_1$};
+\fill[pB!25] (1.450,0.000) rectangle ++(0.360,0.360);
+\fill[pB!25] (1.450,0.360) rectangle ++(0.360,0.360);
+\fill[pB!25] (1.450,0.720) rectangle ++(0.360,0.360);
+\fill[pB!55] (1.810,0.000) rectangle ++(0.360,0.360);
+\fill[pB!55] (1.810,0.360) rectangle ++(0.360,0.360);
+\fill[pB!55] (1.810,0.720) rectangle ++(0.360,0.360);
+\fill[pB!90] (2.170,0.000) rectangle ++(0.360,0.360);
+\fill[pB!90] (2.170,0.360) rectangle ++(0.360,0.360);
+\fill[pB!90] (2.170,0.720) rectangle ++(0.360,0.360);
+\draw[white,line width=0.8pt,step=0.36,shift={(1.450,0)}] (0,0) grid (1.080,1.080);
+\node[pB] at (1.990,-0.3) {$L_2$};
+\fill[pC!25] (2.900,0.000) rectangle ++(0.360,0.360);
+\fill[pC!90] (2.900,0.360) rectangle ++(0.360,0.360);
+\fill[pC!55] (2.900,0.720) rectangle ++(0.360,0.360);
+\fill[pC!55] (3.260,0.000) rectangle ++(0.360,0.360);
+\fill[pC!25] (3.260,0.360) rectangle ++(0.360,0.360);
+\fill[pC!90] (3.260,0.720) rectangle ++(0.360,0.360);
+\fill[pC!90] (3.620,0.000) rectangle ++(0.360,0.360);
+\fill[pC!55] (3.620,0.360) rectangle ++(0.360,0.360);
+\fill[pC!25] (3.620,0.720) rectangle ++(0.360,0.360);
+\draw[white,line width=0.8pt,step=0.36,shift={(2.900,0)}] (0,0) grid (1.080,1.080);
+\node[pC] at (3.440,-0.3) {$L_3$};
+\fill[pD!25] (4.350,0.000) rectangle ++(0.360,0.360);
+\fill[pD!55] (4.350,0.360) rectangle ++(0.360,0.360);
+\fill[pD!90] (4.350,0.720) rectangle ++(0.360,0.360);
+\fill[pD!55] (4.710,0.000) rectangle ++(0.360,0.360);
+\fill[pD!90] (4.710,0.360) rectangle ++(0.360,0.360);
+\fill[pD!25] (4.710,0.720) rectangle ++(0.360,0.360);
+\fill[pD!90] (5.070,0.000) rectangle ++(0.360,0.360);
+\fill[pD!25] (5.070,0.360) rectangle ++(0.360,0.360);
+\fill[pD!55] (5.070,0.720) rectangle ++(0.360,0.360);
+\draw[white,line width=0.8pt,step=0.36,shift={(4.350,0)}] (0,0) grid (1.080,1.080);
+\node[pD] at (4.890,-0.3) {$L_4$};
+\node at (2.7,-0.95) {(a) the four directions of $\mathrm{AG}(2,3)$};
+\begin{scope}[shift={(6.60,0)}]
+\draw[rounded corners,gray!70] (0,-0.25) rectangle (0.9,1.15);\node[font=\scriptsize] at (0.45,1.35) {fiber over $p$};
+\draw[rounded corners,gray!70] (2.4,-0.25) rectangle (3.3,1.15);\node[font=\scriptsize] at (2.85,1.35) {fiber over $p'$};
+\fill (0.45,0.75) circle (1.8pt) node[left,font=\scriptsize] {$(u,p)$};\fill (0.45,0.15) circle (1.8pt) node[left,font=\scriptsize] {$(v,p)$};
+\fill (2.85,0.75) circle (1.8pt) node[right,font=\scriptsize] {$(v,p')$};
+\draw (0.45,0.75)--(0.45,0.15) node[midway,right,font=\scriptsize] {$F$};
+\draw[pC,thick] (0.45,0.75)--(2.85,0.75) node[midway,above,font=\scriptsize] {$I+K_d$};
+\node[font=\scriptsize,align=center] at (1.65,-0.75) {$p,p'$ on a line of direction $d$;\\ $\sum_d K_d=2(J-I-F)$};
+\node at (1.65,-1.55) {(b) the lift};
+\end{scope}
+\begin{scope}[shift={(12.3,0.35)},every node/.style={font=\small}]
+\node[draw,circle,inner sep=1.5pt] (Y) at (0,0) {$Y$};
+\node[draw,circle,inner sep=1pt] (X) at (0.00,1.05) {$X$};
+\draw (Y)--(X) node[midway,fill=white,inner sep=0.5pt,font=\scriptsize] {$1$};
+\node[draw,circle,inner sep=1pt] (Z2) at (1.45,0.00) {$Z_2$};
+\draw (Y)--(Z2) node[midway,fill=white,inner sep=0.5pt,font=\scriptsize] {$11$};
+\node[draw,circle,inner sep=1pt] (Z3) at (-1.45,0.00) {$Z_3$};
+\draw (Y)--(Z3) node[midway,fill=white,inner sep=0.5pt,font=\scriptsize] {$11$};
+\node[draw,circle,inner sep=1pt] (Z4) at (0.00,-1.05) {$Z_4$};
+\draw (Y)--(Z4) node[midway,fill=white,inner sep=0.5pt,font=\scriptsize] {$5$};
+\node at (0,-1.9) {(c) net closure};
+\end{scope}
+\end{tikzpicture}

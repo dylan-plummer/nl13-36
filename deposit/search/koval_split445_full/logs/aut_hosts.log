@@ -1,0 +1,5 @@
+X 1 orbit; grpsize=190080; 6 gens; 13 nodes; maxlev=4 gens 6 orbit sizes [144]
+Y 2 orbits; grpsize=660; 3 gens; 32 nodes (23 bad leaves); maxlev=3 gens 3 orbit sizes [12, 132]
+Z2 3 orbits; grpsize=120; 3 gens; 255 nodes (243 bad leaves); maxlev=3 gens 3 orbit sizes [24, 60, 60]
+Z3 3 orbits; grpsize=96; 3 gens; 124 nodes (113 bad leaves); maxlev=3 gens 3 orbit sizes [24, 24, 96]
+Z4 2 orbits; grpsize=480; 4 gens; 33 nodes (23 bad leaves); maxlev=3 gens 4 orbit sizes [24, 120]

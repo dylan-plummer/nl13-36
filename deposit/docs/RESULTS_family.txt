@@ -1,0 +1,244 @@
+Thirty-eight graphs of negative Latin square type NL_13(36)
+24 November 2026
+
+The modular construction yields 38 ordinary isomorphism classes with
+parameters (1296,481,172,182), including the original graph. Of these,
+28 assign one complementary pair of local relations to the four
+directions of AG(2,3). The other ten combine two different pairs.
+Complements give the same count at (1296,814,514,506).
+Brouwer lists the two orientations together under a question mark.
+https://aeb.win.tue.nl/graphs/srg/srgtab1251-1300.html
+
+All 38 have different distributions for the number of four-cliques
+through a vertex. For example, the original graph has 253448838
+four-cliques in total. The mixed example nl13_1.g6 has 259329438.
+Graph orders of symmetry are 47520 and 23760 respectively. Only two
+of the 38 have the same total number of four-cliques. Those two have
+260938503 each, but their minimum counts through a vertex are 804787
+and 804661. The distribution is an ordinary graph invariant.
+
+The full automorphism group orders and the number of classes are
+
+    order       144  216  288  432  720  864  1080  2160  4320  23760  47520
+    classes       6    2    6    7    3    6     2     2     2      1      1
+
+None of these orders is divisible by 1296. Every graph in this family
+therefore has more than one vertex orbit.
+
+1. A finite closure operation on the 144 cells
+
+Start with either of the two (144,55,22,20) graphs X and Y in the
+original construction. A net here means a set of three partitions of
+the 144 vertices into twelve maximum cocliques of size twelve, with
+each block of one partition meeting each block of another in one point.
+Let F join cells belonging to the same block of any of these partitions.
+If B is the starting graph, put C = J-I-F-B. This operation is reversible
+with the same F.
+
+The spectra giving the operation are elementary. On the orthogonal
+complement of the all-one vector write B=12E-5I. A coclique of size
+twelve attains Hoffman's bound, so its centered indicator belongs to
+the -5 eigenspace. Each of the three partitions therefore gives a
+rank-eleven projection orthogonal to E. The three projections are
+mutually orthogonal because the partitions meet uniformly. Calling
+their sum L gives F=12L-3I and C=12(I-L-E)-5I on this space.
+C has degree 55 and the same parameters as B.
+
+Enumeration to closure gives five isomorphism classes. The counts below
+refer to labelled sets of three unordered partitions on one fixed graph.
+
+    graph   Aut order   12-cocliques   compatible nets   net orbits
+    X          190080            432               288            1
+    Y             660            300              3961           28
+    Z2            120            192               288           11
+    Z3             96            192               288           11
+    Z4            480            192               288            5
+
+All nets on X, Z2, Z3 and Z4 lead to Y. The 28 net orbits on Y give
+X once, Z2 eleven times, Z3 eleven times and Z4 five times. Consequently
+these 28 choices represent every edge partition reachable by iterating
+this operation, with the two degree-55 colours unordered. Their
+degree-33 Latin square graphs F have 27 ordinary isomorphism types.
+
+anchored.py obtains these counts by fixing one point and choosing three
+cocliques through it, one from each partition. For each choice, the other
+eleven blocks of one partition must be disjoint from its chosen block
+and meet each of the other two chosen blocks once. An eleven-clique
+in the block-disjointness graph lists every possibility. Testing the
+three resulting partitions for orthogonality completes the enumeration.
+The sum over stabilizer orbits of anchor triples independently gives the
+total over full-group net orbits. closure.py canonically identifies each
+new residual. No prescribed group action is imposed on the nets.
+
+2. Four directions on nine points
+
+Fix F and write N=J-I-F. Each split B+C=N supplies two degree-55
+relations. Transport all splits to a common labelled copy of F,
+including all images under Aut(F). For each of the four directions d
+of the affine plane of order three, choose a transported constituent
+K_d. The balance condition is
+
+                       sum_d K_d = 2N.
+
+Let L_d join distinct plane points on a common line in direction d.
+The lifted adjacency matrix is
+
+          A = F tensor I_9 + sum_d (I_144 + K_d) tensor L_d.
+
+The row sum is 33+4*2*56=481. On the constant space of the plane the
+operator is 4J+4I-3F. Each of the other four plane spaces sees its own
+direction with eigenvalue 2 and the other three with eigenvalue -1.
+Its operator is F+3K_d-2N-I = J-2I-3(N-K_d). The graph N-K_d is the
+degree-55 partner of K_d, with restricted eigenvalues 7 and -5.
+Together these formulas give the restricted eigenvalues 13 and -23 and
+the identity A^2 = 299I - 10A + 182J.
+
+paired.py aligns the Latin graphs and develops the splits under their
+full automorphism groups. four_layers.py joins all unordered pairs of
+constituents against complementary pair sums, allowing repetitions.
+The plane linear group induces S4 on its four directions. Quotienting
+by that action and the common action of Aut(F) yields 38 possibilities.
+All satisfy the balance condition as two complementary pairs, including
+28 repetitions of one pair. The modular seed's own Latin square admits
+24 labelled unordered splits in this closure and gives eight lift types.
+The calculation exhausts these five local graphs, their nets and this
+four-direction combination. It gives a lower bound for the complete
+parameter set.
+
+3. Graphs of known parameters
+
+Taking unions of the three partition relations and the two degree-55
+relations of each reachable decomposition gives the following counts.
+Each constituent of weight w has restricted matrix 12P-wI on its
+projection space decomposition. The five projections are pairwise
+orthogonal, so summing any subset gives the Latin-square-type graph
+of the total weight. The available weights are 1,1,1,5,5.
+Complementary orientations are counted once. The two smaller sums
+give twelve disjoint 12-cliques and the ordinary 12 by 12 rook graph.
+
+    parameters         ordinary classes   vertex-transitive classes
+    144,33,12,6                      27                           0
+    144,55,22,20                      5                           1
+    144,66,30,30                     89                           2
+
+All five degree-55 graphs have no 12-clique. Of the 89 degree-66 graphs,
+88 have exactly twelve 12-cliques. The exceptional graph ls6_2.g6 has
+144 of them, forming 288 parallel classes, with no orthogonal pair of
+classes. These facts distinguish all 94 graphs from the respective
+graphs of orthogonal arrays of widths five and six. In particular a
+geometric width-six graph needs six orthogonal parallel classes.
+
+For comparison, the five degree-55 records of Brady in the campaign
+have no 12-coclique. Its 39 degree-66 Brady records have neither a
+12-clique nor a 12-coclique. Every degree-66 graph above has both.
+These checks distinguish the local examples from those records.
+Global priority on the known 144-vertex rows is undetermined.
+https://www.combinatorics.org/ojs/index.php/eljc/article/view/v32i1p24
+https://aeb.win.tue.nl/graphs/srg/srgtab101-150.html
+
+4. What transfers to another open row
+
+Within the five-class scheme, allow each of the six local relations
+(including equality) its own arbitrary symmetric binary matrix on t
+marks. Only the coefficient of equality must have zero diagonal. This
+includes intransitive choices of the marks. The campaign inventory of
+23 November has 44 open complementary parameter pairs at orders 144t
+for 2 <= t <= 9. Four are at order 288, eleven at 576, eleven at 1008
+and eighteen at 1296. An exhaustive test realizes only the degree-481
+row. This result applies to the stated block construction.
+
+In detail, let F_0 be the equality coefficient and S the weighted sum of
+the five other coefficient matrices with weights 1,1,1,5,5. The constant
+local block is H=F_0+11S. For a target (v,k,l,m) it must have row sum k
+and satisfy H^2=(k-m)I+(l-m)H+144mJ. Its entries must give S values in
+[0,3], [5,8] or [10,13]. transfers.py enumerates all such symmetric H
+up to permissible prefix relabelling, checking row sums, row norms and
+inner products. For each H, reduction modulo eleven determines F_0.
+On each nonconstant local space the block is F_0-S+12K. Its required
+quadratic equation enumerates the possible binary K. The entrywise
+quotient of S by five fixes the sum of the two heavy coefficients, and
+the remainder fixes the sum of the three light ones. Both joins are
+exact. The successful row is a positive control.
+
+There is a concrete bridge beyond the five-class scheme. If some
+degree-55 graph B admits a partition of its complementary edges into two
+graphs U,V with parameters (144,44,16,12), then the nine-point rook
+matrix P and its complement Q give both of the following open rows.
+
+  * B tensor I + U tensor P + V tensor Q has (1296,407,118,132).
+  * U tensor I + V tensor P + (B+I) tensor Q has (1296,444,144,156).
+
+On each restricted rook space these formulas reduce to a scalar shift
+of minus three times a constituent, with a multiple of J. On the plane
+constant space they reduce to 4J-4I-3B and 4J-3U respectively.
+The restricted spectra are 11,-25 and 12,-24.
+
+A geometric degree-44 constituent would be a four-net of B-cocliques.
+Any three of its classes would produce a degree-55 residual containing
+an entire fourth class of 12-cliques. All five residual types have
+clique number less than twelve. Hence neither of the required degree-44
+constituents can be geometric when B belongs to this closure.
+
+We also tested nongeometric splits invariant colour by colour under a
+subgroup of Aut(B) of order at least 32. For X,Y,Z2,Z3,Z4 the respective
+numbers of subgroup conjugacy classes are 96,4,2,5,18. All 125 cases
+are infeasible. This is a finite solver exclusion. GAP descends maximal
+subgroup classes with conjugacy deduplication. For each action the model
+places binary variables on complementary pair orbits and imposes
+
+       (B+5I)(U+4I)=20J,     U^2=32I+4U+12J.
+
+The first condition follows from disjoint Latin-square-type projections.
+The run with a degree-33 partner on the full Y group recovers a known
+positive example. Remaining colour-preserving groups of order below 32,
+including the trivial group, are outside this exclusion. Other local
+graphs can also supply the bridge.
+https://aeb.win.tue.nl/graphs/srg/srgtab1251-1300.html
+
+5. Reproduction and independent checks
+
+The archive contains 159 graph6 files, the construction data, and the
+checks below. Run from its top directory.
+
+    python construct_family.py /tmp/nl13-rebuilt
+    python audit_catalog.py
+    OPENBLAS_NUM_THREADS=2 python verify_distinct.py
+
+The first command needs NumPy and rebuilds all files from the modular
+starter, net indices and explicit permutations. It checks each recorded
+SHA-256. The second uses only the standard library and tests every
+unordered pair in every export. The 38 large graphs account for
+31888080 pair checks. The 121 small graphs account for 1245816.
+
+The final independent check counts triangles in the neighborhood of a
+vertex v, which is exactly the number of four-cliques containing v.
+The trace of the cube of that neighborhood's adjacency matrix counts
+each such triangle six times. Two verified translations allow the same
+count to serve the nine vertices above each cell. This check reproduces
+38 distinct histograms directly from the serialized graphs, without an
+isomorphism engine, a digest comparison or a prescribed vertex colouring.
+The separate enumeration also used coloured nauty canonical labellings
+with intrinsic colours, ordinary nauty certificates for local graphs,
+and bliss for automorphism orders.
+
+SHA256SUMS lists the exported graphs. original_identification.out checks
+the previous witness against nl13_0.g6 up to isomorphism. The files
+full_catalog.json, local_fusions.json and clique_invariants.json record
+the per-class results.
+
+To replay the search, anchored.py regenerates the net orbits for X and Y.
+closure.py continues from those orbits. local_fusions.py enumerates
+the local graphs. After compiling edge_cliques.cpp as a shared library
+at /tmp/nl13_edge_cliques.so, classify.py followed by four_layers.py
+regenerates the four-direction census. The two optional solver-chosen
+seed nets used for the first graph filenames are stored as X_net3.json
+and Y_net3.json. They are rediscovered by the full net census.
+
+    g++ -O3 -march=native -shared -fPIC edge_cliques.cpp -o /tmp/nl13_edge_cliques.so
+
+transfers.py replays the 44-row scan. check_subgroup_splits.py replays
+the 125 colour-preserving subgroup models from their generators. The
+enumeration scripts additionally use igraph, pynauty, NetworkX, SciPy
+and OR-Tools from the srg environment. The subgroup representatives
+were generated with GAP. The local_aliases field of full_catalog.json
+maps intermediate constituent labels to the corresponding ls5 exports.

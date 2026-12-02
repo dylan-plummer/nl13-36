@@ -1,0 +1,4 @@
+B = Y (144, 55, 22, 20) type (5, 4, 4) {'mV': 4, 'kU': 44, 'lamU': 16, 'muU': 12}
+y=0 candidates=220 status=OPTIMAL complete=True wall=133.66s
+y=11 candidates=220 status=OPTIMAL complete=True wall=65.27s
+ALL COMPLETE total 199.7s

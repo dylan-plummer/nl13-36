@@ -1,0 +1,2 @@
+y=0 vars=88 SCIP=INFEASIBLE solutions=0 (exact-checked) 52.1s
+y=7 vars=88 SCIP=FEASIBLE solutions=1 (exact-checked) 14.6s

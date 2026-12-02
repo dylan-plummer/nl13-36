@@ -1,0 +1,2 @@
+SUB 1 order 80 translations+mult_by_w^3 | vars 2 pairs 1 | cpsat OPTIMAL solutions 2 complete True | exact-valid splits 2 | 0.5s
+SUB 2 order 16 translations (regular) | vars 10 pairs 45 | cpsat OPTIMAL solutions 12 complete True | exact-valid splits 12 | 0.0s

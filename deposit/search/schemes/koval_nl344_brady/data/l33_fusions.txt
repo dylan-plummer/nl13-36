@@ -1,0 +1,6 @@
+classes (valency): [26, 26, 13, 39, 39]
+SRG union (3,) -> (144, 39, 6, 12)
+SRG union (0, 1, 2, 4) -> (144, 104, 76, 72)
+FUSION rank 3: [[3], [0, 1, 2, 4]] ; class srg params [(144, 39, 6, 12), (144, 104, 76, 72)]
+FUSION rank 6: [[0], [1], [2], [3], [4]] ; class srg params [None, None, None, (144, 39, 6, 12), None]
+number of fusion schemes (incl. the scheme itself, excl. trivial): 2

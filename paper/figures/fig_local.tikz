@@ -1,0 +1,86 @@
+\begin{tikzpicture}[font=\small]
+\draw[gray!35] (0.000,-0.200) circle (1.45);
+\draw[pA,line width=1.6pt] (0.000,1.250)--(-0.852,0.973);
+\draw[pA,line width=1.6pt] (1.379,0.248)--(0.852,0.973);
+\draw[pA,line width=1.6pt] (0.852,-1.373)--(1.379,-0.648);
+\draw[pA,line width=1.6pt] (-0.852,-1.373)--(0.000,-1.650);
+\draw[pA,line width=1.6pt] (-1.379,0.248)--(-1.379,-0.648);
+\draw[pA,line width=1.6pt] (-2.000,0.250)--(-2.000,-0.650);
+\draw[fill=black] (0.000,1.250) circle (2.7pt);
+\node at (0.000,1.550) {$1$};
+\draw[fill=white] (0.852,0.973) circle (2.7pt);
+\node at (1.029,1.216) {$2$};
+\draw[fill=black] (1.379,0.248) circle (2.7pt);
+\node at (1.664,0.341) {$4$};
+\draw[fill=white] (1.379,-0.648) circle (2.7pt);
+\node at (1.664,-0.741) {$8$};
+\draw[fill=black] (0.852,-1.373) circle (2.7pt);
+\node at (1.029,-1.616) {$5$};
+\draw[fill=white] (0.000,-1.650) circle (2.7pt);
+\node at (0.000,-1.950) {$10$};
+\draw[fill=black] (-0.852,-1.373) circle (2.7pt);
+\node at (-1.029,-1.616) {$9$};
+\draw[fill=white] (-1.379,-0.648) circle (2.7pt);
+\node at (-1.664,-0.741) {$7$};
+\draw[fill=black] (-1.379,0.248) circle (2.7pt);
+\node at (-1.664,0.341) {$3$};
+\draw[fill=white] (-0.852,0.973) circle (2.7pt);
+\node at (-1.029,1.216) {$6$};
+\draw[fill=white] (-2.000,0.250) circle (2.7pt);\node[left=2pt] at (-2.000,0.250) {$0$};
+\draw[fill=black] (-2.000,-0.650) circle (2.7pt);\node[left=2pt] at (-2.000,-0.650) {$\infty$};
+\node at (-0.4,-2.35) {(a) $M_0$ and the signs $h_0$};
+\draw[gray!35] (5.000,-0.200) circle (1.45);
+\draw[pC,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (5.000,1.250)--(5.000,-1.650);
+\draw[pD,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (5.852,0.973) to[bend left=25] (6.379,0.248);
+\draw[pC,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (6.379,0.248)--(3.621,-0.648);
+\draw[pD,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (6.379,-0.648) to[bend left=25] (5.852,-1.373);
+\draw[pC,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (5.852,-1.373)--(4.148,0.973);
+\draw[pD,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (5.000,-1.650) to[bend left=25] (4.148,-1.373);
+\draw[pC,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (4.148,-1.373)--(5.852,0.973);
+\draw[pD,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (3.621,-0.648) to[bend left=25] (3.621,0.248);
+\draw[pC,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (3.621,0.248)--(6.379,-0.648);
+\draw[pD,-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (4.148,0.973) to[bend left=25] (5.000,1.250);
+\draw[gray!70!black,{Stealth[length=5pt]}-{Stealth[length=5pt]},thick,shorten >=3pt,shorten <=3pt] (3.000,0.250)--(3.000,-0.650);
+\draw[fill=black] (5.000,1.250) circle (2.7pt);
+\node at (5.000,1.550) {$1$};
+\draw[fill=white] (5.852,0.973) circle (2.7pt);
+\node at (6.029,1.216) {$2$};
+\draw[fill=black] (6.379,0.248) circle (2.7pt);
+\node at (6.664,0.341) {$4$};
+\draw[fill=white] (6.379,-0.648) circle (2.7pt);
+\node at (6.664,-0.741) {$8$};
+\draw[fill=black] (5.852,-1.373) circle (2.7pt);
+\node at (6.029,-1.616) {$5$};
+\draw[fill=white] (5.000,-1.650) circle (2.7pt);
+\node at (5.000,-1.950) {$10$};
+\draw[fill=black] (4.148,-1.373) circle (2.7pt);
+\node at (3.971,-1.616) {$9$};
+\draw[fill=white] (3.621,-0.648) circle (2.7pt);
+\node at (3.336,-0.741) {$7$};
+\draw[fill=black] (3.621,0.248) circle (2.7pt);
+\node at (3.336,0.341) {$3$};
+\draw[fill=white] (4.148,0.973) circle (2.7pt);
+\node at (3.971,1.216) {$6$};
+\draw[fill=white] (3.000,0.250) circle (2.7pt);\node[left=2pt] at (3.000,0.250) {$0$};
+\draw[fill=black] (3.000,-0.650) circle (2.7pt);\node[left=2pt] at (3.000,-0.650) {$\infty$};
+\node at (4.60,-2.35) {(b) the permutation $f$};
+\node[font=\scriptsize,anchor=west,align=left] at (6.55,-1.75) {\textcolor{pC}{\rule{8pt}{1.2pt}} $x\mapsto -x$ on squares\\ \textcolor{pD}{\rule{8pt}{1.2pt}} $x\mapsto 2x$ on nonsquares};
+\begin{scope}[shift={(11.3,0)},every node/.style={font=\small}]
+\node (K) at (1.6,1.9) {$K_{144}$};
+\node (RT) at (0,0.55) {$R\cup T$};\node (Xo) at (1.6,0.55) {$X$};\node (CY) at (3.2,0.55) {$C\cup Y$};
+\node[font=\scriptsize,gray,below=-1pt] at (RT.south) {$22$};\node[font=\scriptsize,gray,below=-1pt] at (Xo.south) {$55$};\node[font=\scriptsize,gray,below=-1pt] at (CY.south) {$66$};
+\node[pA] (R) at (-0.5,-1.05) {$R$};\node[pC] (T) at (0.5,-1.05) {$T$};
+\node[pB] (C) at (2.7,-1.05) {$C$};\node (Y) at (3.7,-1.05) {$Y$};
+\foreach \v in {R,T,C} {\node[font=\scriptsize,gray,below=-1pt] at (\v.south) {$11$};}
+\node[font=\scriptsize,gray,below=-1pt] at (Y.south) {$55$};
+\draw (K)--(RT) (K)--(Xo) (K)--(CY);
+\draw[densely dotted,thick] ([yshift=-8pt]RT.south)--(R) ([yshift=-8pt]RT.south)--(T);
+\draw[densely dashed] ([yshift=-8pt]CY.south)--(C) ([yshift=-8pt]CY.south)--(Y);
+\node[font=\scriptsize,anchor=west] at (4.05,0.55) {rank $4$, $M_{12}{:}2$};
+\node[font=\scriptsize,anchor=west,align=left] at (4.05,-1.05) {$(1,1,1,5,5)$,\\ $\mathrm{PSL}(2,11)$};
+\node at (1.9,-2.35) {(c) the refinement};
+\end{scope}
+
+
+
+\end{tikzpicture}

@@ -1,0 +1,4 @@
+model: 80 edge vars, 240 identity eqs, 720 product literals (srg)
+STATUS OPTIMAL wall 0.3s
+exact check failures: []
+VERDICT FOUND

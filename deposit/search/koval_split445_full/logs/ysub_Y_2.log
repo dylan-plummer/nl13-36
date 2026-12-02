@@ -1,0 +1,3 @@
+subset K=40 seed=2 S=[0, 4, 5, 10, 15, 22, 23, 24, 30, 31, 41, 42, 44, 47, 49, 55, 60, 65, 68, 69, 72, 79, 93, 96, 101, 107, 111, 112, 114, 115, 116, 117, 120, 124, 129, 131, 133, 134, 136, 141]
+unfixed sub-model: INFEASIBLE 9.8s
+VERDICT COMPLETE INFEASIBLE (sub-model)

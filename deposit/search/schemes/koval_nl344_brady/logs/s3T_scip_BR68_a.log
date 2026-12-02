@@ -1,0 +1,23 @@
+SUB 1 order 576 norbits 1 transitive true name C3 : ((C4 x C4) : (C3 : C4)) | vars 14 pairs 91 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.3s
+SUB 2 order 288 norbits 1 transitive true name C3 x (((C4 x C4) : C2) : C3) | vars 27 pairs 351 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 1.0s
+SUB 3 order 192 norbits 2 transitive false name (C4 x C4) : (C3 : C4) | vars 41 pairs 680 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.8s
+SUB 4 order 192 norbits 2 transitive false name (C4 x C4) : (C3 : C4) | vars 41 pairs 706 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.8s
+SUB 5 order 192 norbits 2 transitive false name (C4 x C4) : (C3 : C4) | vars 41 pairs 680 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.8s
+SUB 6 order 192 norbits 2 transitive false name C3 : ((C4 x C4) : C4) | vars 41 pairs 706 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 0.8s
+SUB 7 order 144 norbits 1 transitive true name C3 x ((C4 x C4) : C3) | vars 47 pairs 1081 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 10.7s
+SUB 8 order 144 norbits 1 transitive true name C3 : (A4 : C4) | vars 47 pairs 1081 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 12.8s
+SUB 9 order 96 norbits 3 transitive false name ((C4 x C4) : C2) : C3 | vars 81 pairs 2187 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 7.4s
+SUB 10 order 96 norbits 3 transitive false name ((C4 x C4) : C2) : C3 | vars 81 pairs 2349 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 17.8s
+SUB 11 order 96 norbits 3 transitive false name ((C4 x C4) : C2) : C3 | vars 81 pairs 2187 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 12.3s
+SUB 12 order 96 norbits 3 transitive false name C3 x ((C4 x C4) : C2) | vars 81 pairs 2349 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 25.0s
+SUB 13 order 96 norbits 2 transitive false name C3 : ((C2 x C2 x C2) : C4) | vars 74 pairs 2404 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 25.1s
+SUB 14 order 96 norbits 3 transitive false name C3 : ((C2 x C2 x C2) : C4) | vars 75 pairs 2340 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 1.1s
+SUB 15 order 72 norbits 2 transitive false name C6 x A4 | vars 94 pairs 3842 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 97.6s
+SUB 16 order 64 norbits 5 transitive false name (C4 x C4) : C4 | vars 122 pairs 3832 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 1.8s
+SUB 17 order 48 norbits 5 transitive false name (C6 x C2) : C4 | vars 149 pairs 7161 | scip INFEASIBLE solutions 0 complete True | exact-valid splits 0 | 2.9s
+SUB 18 order 48 norbits 4 transitive false name C6 x D8 | vars 148 pairs 7456 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 121.8s
+SUB 19 order 48 norbits 3 transitive false name (C4 x C4) : C3 | vars 141 pairs 7191 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 121.9s
+SUB 20 order 48 norbits 5 transitive false name C6 x D8 | vars 155 pairs 6895 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 121.6s
+SUB 21 order 48 norbits 3 transitive false name A4 : C4 | vars 141 pairs 7464 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 121.9s
+SUB 22 order 48 norbits 3 transitive false name (C4 x C4) : C3 | vars 141 pairs 7191 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 121.4s
+SUB 23 order 48 norbits 3 transitive false name C12 x C4 | vars 141 pairs 7755 | scip NOT_SOLVED(6) solutions 0 complete False | exact-valid splits 0 | 122.3s

@@ -1,0 +1,5 @@
+B = BR68_1 (144, 52, 16, 20) type (-4, -3, -4) {'mV': -4, 'kU': 39, 'lamU': 6, 'muU': 12}
+y=0 candidates=4 status=OPTIMAL complete=True wall=126.68s
+y=1 candidates=4 status=OPTIMAL complete=True wall=154.40s
+y=77 candidates=4 status=OPTIMAL complete=True wall=136.76s
+ALL COMPLETE total 418.3s

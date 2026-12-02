@@ -1,0 +1,16 @@
+B = AG8_0+AG8_1+AG8_2 (64, 21, 8, 6) type (3, 3, 3) {'mV': 3, 'kU': 21, 'lamU': 8, 'muU': 6}
+y=0 candidates=15728 status=OPTIMAL complete=True wall=223.59s
+y=1 candidates=15728 status=OPTIMAL complete=True wall=205.06s
+y=2 candidates=15728 status=OPTIMAL complete=True wall=166.33s
+y=3 candidates=15728 status=OPTIMAL complete=True wall=185.42s
+y=4 candidates=15728 status=OPTIMAL complete=True wall=191.82s
+y=5 candidates=15728 status=OPTIMAL complete=True wall=217.25s
+y=6 candidates=15728 status=OPTIMAL complete=True wall=218.65s
+y=7 candidates=15728 status=OPTIMAL complete=True wall=196.78s
+y=8 candidates=15728 status=OPTIMAL complete=True wall=221.26s
+y=9 candidates=15728 status=OPTIMAL complete=True wall=176.48s
+y=10 candidates=15728 status=OPTIMAL complete=True wall=156.26s
+y=11 candidates=15728 status=OPTIMAL complete=True wall=154.13s
+y=12 candidates=15728 status=OPTIMAL complete=True wall=161.30s
+y=13 candidates=15728 status=OPTIMAL complete=True wall=159.87s
+y=14 candidates=15728 status=OPTIMAL complete=True wall=144.07s

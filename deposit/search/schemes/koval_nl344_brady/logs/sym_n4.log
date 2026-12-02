@@ -1,0 +1,16 @@
+!!! SPLIT FOUND SUB 1 order 80 translations+mult_by_w^3
+!!! SPLIT FOUND SUB 1 order 80 translations+mult_by_w^3
+SUB 1 order 80 translations+mult_by_w^3 | vars 2 eqs 3 | OPTIMAL solutions 2 complete True | U srg 2 | valid splits 2 | 0.1s
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+!!! SPLIT FOUND SUB 2 order 16 translations (regular)
+SUB 2 order 16 translations (regular) | vars 10 eqs 15 | OPTIMAL solutions 12 complete True | U srg 12 | valid splits 12 | 0.2s

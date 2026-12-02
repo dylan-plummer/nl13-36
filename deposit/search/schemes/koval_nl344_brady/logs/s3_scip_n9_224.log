@@ -1,0 +1,2 @@
+SUB 1 order 1620 translations+mult_by_w^4 | vars 3 pairs 3 | scip OPTIMAL solutions 3 complete True | exact-valid splits 3 | 0.2s
+SUB 2 order 81 translations (regular) | vars 30 pairs 435 | scip OPTIMAL solutions 198 complete True | exact-valid splits 198 | 350.4s
