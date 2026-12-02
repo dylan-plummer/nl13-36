@@ -31,8 +31,6 @@
 \DeclareMathOperator{\AGL}{AGL}
 \newcommand{\LS}{\mathrm{LS}}
 \newcommand{\NL}{\mathrm{NL}}
-% Placeholders (DOI, deposit date), filled on the deposit day.
-\newcommand{\draftnote}[1]{\textcolor{red!70!black}{\textsf{[#1]}}}
 
 \title[Strongly regular graphs of type $\NL_{13}(36)$]{New strongly regular graphs of negative Latin square type $\NL_{13}(36)$}
 
@@ -55,7 +53,7 @@ We construct $38$ pairwise non-isomorphic strongly regular graphs with parameter
 
 \section{Introduction}\label{sec:intro}
 
-A graph of \emph{Latin square type} $\LS_m(n)$ is a regular graph of degree $m(n-1)$ on $n^2$ vertices whose eigenvalues on $\one^\perp$ are $n-m$ and $-m$ (for $m=1$ it is $nK_n$); a graph of \emph{negative Latin square type} $\NL_m(n)$ is a strongly regular graph with parameters $(n^2,m(n+1),m^2+3m-n,m^2+m)$ and eigenvalues $m$, $m-n$ on $\one^\perp$~\cite{BvM}. For $n=36$, $m=13$ this is $(1296,481,172,182)$, with spectrum $481^1\,13^{814}\,(-23)^{481}$. Brouwer's table~\cite{Btab} lists this row and its complement $(1296,814,514,506)$ as open (checked on \draftnote{deposit date}).
+A graph of \emph{Latin square type} $\LS_m(n)$ is a regular graph of degree $m(n-1)$ on $n^2$ vertices whose eigenvalues on $\one^\perp$ are $n-m$ and $-m$ (for $m=1$ it is $nK_n$); a graph of \emph{negative Latin square type} $\NL_m(n)$ is a strongly regular graph with parameters $(n^2,m(n+1),m^2+3m-n,m^2+m)$ and eigenvalues $m$, $m-n$ on $\one^\perp$~\cite{BvM}. For $n=36$, $m=13$ this is $(1296,481,172,182)$, with spectrum $481^1\,13^{814}\,(-23)^{481}$. Brouwer's table~\cite{Btab} lists this row and its complement $(1296,814,514,506)$ as open (checked on 2 December 2026).
 
 \begin{theorem}\label{thm:main}
 There are at least $38$ pairwise non-isomorphic strongly regular graphs with parameters $(1296,481,172,182)$, none of them vertex-transitive. The graph of Corollary~\ref{cor:seed} has automorphism group $\PSL(2,11)\times(S_3\wr C_2)$ of order $47520$, with vertex orbits of sizes $108$ and $1188$.
@@ -224,7 +222,7 @@ No scheme of type $(3,4,4)$ has the $\srg(144,52,16,20)$ of Brady~\cite{Brady} a
 
 \section{Data and verification}\label{sec:data}
 
-The repository \url{https://github.com/dylan-plummer/nl13-36} \draftnote{DOI} contains the $38$ graphs, the $121$ local graphs on $144$ points ($27$ of type $\LS_3(12)$, the $5$ hosts, $89$ of type $\LS_6(12)$), programs that rebuild all $159$ graph6 files from the definitions in Section~\ref{sec:local}, and the programs and logs of every computation above, including both authors' independent checks of the searches in Section~\ref{sec:open} \draftnote{A.K.'s verification programs and his $(4,4,5)$ package to be added}. Programs written separately from the construction code rebuild the seed from the text, check every identity exactly on all pairs, and recompute the automorphism groups (nauty~\cite{nauty}, bliss~\cite{bliss}) and the fusion count.
+The repository \url{https://github.com/dylan-plummer/nl13-36} (archived as \href{https://doi.org/10.5281/zenodo.24760712}{doi:10.5281/zenodo.24760712}) contains the $38$ graphs, the $121$ local graphs on $144$ points ($27$ of type $\LS_3(12)$, the $5$ hosts, $89$ of type $\LS_6(12)$), programs that rebuild all $159$ graph6 files from the definitions in Section~\ref{sec:local}, and the programs and logs of every computation above, including both authors' independent checks of the searches in Section~\ref{sec:open}, and A.K.'s verification programs and his $(4,4,5)$ package. Programs written separately from the construction code rebuild the seed from the text, check every identity exactly on all pairs, and recompute the automorphism groups (nauty~\cite{nauty}, bliss~\cite{bliss}) and the fusion count.
 
 \emph{Independent verification by A.~Kova\v{l}.} All checks on A.K.'s side used programs written from the text; none of the construction code was run. The seed was rebuilt from Sections~\ref{sec:local} and~\ref{sec:lift} alone, with every identity of Lemmas~\ref{lem:H}--\ref{lem:T} and Proposition~\ref{prop:local} checked exactly. The $38$ files are $\srg(1296,481,172,182)$ by an exact check on all pairs; Traces~\cite{nauty} gives the $38$ groups, and the $4$-clique distributions are pairwise different. GAP~4.12.1~\cite{GAP} confirms $\Aut X=M_{12}{:}2$, the spread stabilizer $\PSL(2,11)$, and the group of Theorem~\ref{thm:main}. The fusion count of Section~\ref{sec:lift} was repeated over all $2^{29}$ colorings. Propositions~\ref{prop:closure} and~\ref{prop:38} were recomputed from the rebuilt $X$ and $Y$, with the same hosts, net counts and $38$ graphs.
 
@@ -236,7 +234,7 @@ The repository \url{https://github.com/dylan-plummer/nl13-36} \draftnote{DOI} co
 
 \bibitem{Brady} A.~C.~Brady, \emph{New strongly regular graphs found via local search for partial difference sets}, Electron.\ J.\ Combin.\ \textbf{32}(1) (2025), \#P1.24.
 
-\bibitem{Btab} A.~E.~Brouwer, \emph{Parameters of strongly regular graphs}, \url{https://aeb.win.tue.nl/graphs/srg/srgtab.html}, consulted \draftnote{deposit date}.
+\bibitem{Btab} A.~E.~Brouwer, \emph{Parameters of strongly regular graphs}, \url{https://aeb.win.tue.nl/graphs/srg/srgtab.html}, consulted 2 December 2026.
 
 \bibitem{BIK} A.~E.~Brouwer, F.~Ihringer and W.~M.~Kantor, \emph{Strongly regular graphs satisfying the $4$-vertex condition}, Combinatorica \textbf{43} (2023), 257--276.
 

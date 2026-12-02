@@ -2,8 +2,9 @@
 
 Joint deposit of D. Plummer and A. Kovaľ.
 
-**Version 0.7 (2 December 2026).**
+**Version 1.0 (2 December 2026), DOI [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712).**
 - License: CC-BY-4.0. Title of the note: "New strongly regular graphs of negative Latin square type NL₁₃(36)".
+- Since 0.7: Brouwer's table re-checked on 2 December 2026 (both orientations still `?`); DOI added.
 - Since 0.6: A. Kovaľ's full (4,4,5) search package (`search/koval_split445_full/`: code, logs, data, his README with
   the Z3/Z4 orbit erratum, and its own SHA256SUMS) and his verification programs behind the paragraph in Section 7 of
   the note (`verification/koval_nl13_checks/`, with logs and a README that maps each program to the statement it
@@ -28,7 +29,7 @@ Joint deposit of D. Plummer and A. Kovaľ.
 
 | claim | status |
 |---|---|
-| srg(1296, 481, 172, 182) = NL₁₃(36), and its complement (1296, 814, 514, 506), exist | both orientations open (`?`) in Brouwer's table, checked 24 Nov 2026 (snapshot in `audit/`) and re-checked on the deposit date |
+| srg(1296, 481, 172, 182) = NL₁₃(36), and its complement (1296, 814, 514, 506), exist | both orientations open (`?`) in Brouwer's table, checked 24 Nov 2026 (snapshot in `audit/`) and re-checked on 2 December 2026 |
 | There are at least **38** pairwise non-isomorphic such graphs | `family/graphs/nl13_0.g6` … `nl13_37.g6` |
 | None of the 38 is vertex-transitive | no automorphism group order is divisible by 1296 |
 | By-products on 144 vertices: graphs with parameters LS₃(12), LS₅(12) and LS₆(12) | 27, 5 and 89 isomorphism classes; these rows were already known |

@@ -2,7 +2,7 @@
 
 Note, data and programs for
 
-> D. Plummer and A. Kovaľ, *New strongly regular graphs of negative Latin square type NL₁₃(36)*, 2 December 2026.
+> D. Plummer and A. Kovaľ, *New strongly regular graphs of negative Latin square type NL₁₃(36)*, 2 December 2026. DOI [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712).
 
 We construct 38 pairwise non-isomorphic strongly regular graphs with parameters (1296, 481, 172, 182) = NL₁₃(36).
 These parameters and those of the complements, (1296, 814, 514, 506), were open in Brouwer's table. The local
@@ -45,4 +45,5 @@ The note, the data and the programs are released under [CC BY 4.0](https://creat
 
 ## Citation
 
-The Zenodo record of each release takes its metadata from `.zenodo.json`. See also `CITATION.cff`.
+Version 1.0 is archived on Zenodo, DOI [10.5281/zenodo.24760712](https://doi.org/10.5281/zenodo.24760712). The record takes its metadata from
+`.zenodo.json`. See also `CITATION.cff`.
